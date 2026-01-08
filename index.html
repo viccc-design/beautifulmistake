@@ -1,0 +1,5203 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+  <!-- Primary Meta Tags -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  
+  <!-- SEO Meta Tags -->
+  <title>VIC - The Most Beautiful Mistake | Creative Strategy &amp; Cultural Impact</title>
+  <meta name="title" content="VIC - The Most Beautiful Mistake | Creative Strategy &amp; Cultural Impact">
+  <meta name="description" content="Transforming rebellion into strategy, chaos into cultural movements. A decade of sonic identities that shift the zeitgeist. Based in Mexico City.">
+  <meta name="keywords" content="creative strategy, cultural impact, music supervision, sonic identity, artist development, VIC, BurningHouse">
+  <meta name="author" content="VIC">
+  <meta name="robots" content="index, follow">
+  
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://viccoronado.com/">
+  <meta property="og:title" content="The Most Beautiful Mistake">
+  <meta property="og:description" content="Transforming rebellion into strategy, chaos into cultural movements. A decade of sonic identities that shift the zeitgeist.">
+  <meta property="og:image" content="https://viccoronado.com/og-image.jpg">
+  <meta property="og:site_name" content="VIC - The Most Beautiful Mistake">
+  <meta property="og:locale" content="en_US">
+  
+  <!-- Twitter -->
+  <meta property="twitter:card" content="summary_large_image">
+  <meta property="twitter:url" content="https://viccoronado.com/">
+  <meta property="twitter:title" content="The Most Beautiful Mistake">
+  <meta property="twitter:description" content="Transforming rebellion into strategy, chaos into cultural movements.">
+  <meta property="twitter:image" content="https://viccoronado.com/og-image.jpg">
+  <meta name="twitter:creator" content="@viccoronado">
+  
+  <!-- Canonical URL -->
+  <link rel="canonical" href="https://viccoronado.com/">
+  
+  <!-- Favicon -->
+  <link rel="icon" type="image/x-icon" href="/favicon.ico">
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+  <link rel="manifest" href="/site.webmanifest">
+  
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.loli.net">
+  <link rel="preconnect" href="https://gstatic.loli.net" crossorigin="">
+  <link href="https://fonts.loli.net/css2?family=Bebas+Neue&amp;family=Inter:wght@300;400;700;900&amp;display=swap" rel="stylesheet">
+  
+  <!-- Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "VIC",
+    "url": "https://viccoronado.com",
+    "sameAs": [
+      "https://www.linkedin.com/in/viccoronado",
+      "https://www.instagram.com/viccoronado",
+      "https://twitter.com/viccoronado"
+    ],
+    "jobTitle": "Creative Strategist & Cultural Impact Specialist",
+    "worksFor": {
+      "@type": "Organization",
+      "name": "BurningHouse",
+      "description": "Artist-first creative agency"
+    },
+    "description": "Transforming rebellion into strategy, chaos into cultural movements",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Mexico City",
+      "addressCountry": "MX"
+    }
+  }
+  </script>
+  
+  <style>
+    :root {
+      --red: #8B0000;
+      --void: #0A0A0A;
+      --light: #EAEAE5;
+      --dark-red: #5C0000;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      background: var(--void);
+      color: var(--light);
+      overflow-x: hidden;
+      line-height: 1.6;
+    }
+
+    /* Grain Effect */
+    .grain {
+      position: fixed;
+      inset: 0;
+      background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 400 400' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)' opacity='0.02'/%3E%3C/svg%3E");
+      pointer-events: none;
+      z-index: 1000;
+      mix-blend-mode: overlay;
+    }
+
+    /* Custom Cursor */
+    .cursor {
+      position: fixed;
+      width: 20px;
+      height: 20px;
+      border: 2px solid var(--red);
+      border-radius: 50%;
+      pointer-events: none;
+      z-index: 9999;
+      transform: translate(-50%, -50%);
+      transition: transform 0.1s ease-out, opacity 0.2s ease;
+      opacity: 0.7;
+    }
+
+    .cursor.hover {
+      transform: translate(-50%, -50%) scale(1.5);
+      opacity: 1;
+    }
+
+    /* Skip to content link for accessibility */
+    .skip-link {
+      position: absolute;
+      top: -40px;
+      left: 0;
+      background: var(--red);
+      color: var(--light);
+      padding: 8px;
+      text-decoration: none;
+      z-index: 10000;
+      font-size: 0.8rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+    }
+
+    .skip-link:focus {
+      top: 0;
+    }
+
+    /* Hero Section */
+    .hero {
+      height: 100vh;
+      position: relative;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+    }
+
+    .hero::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background:
+        radial-gradient(circle at 20% 50%, rgba(139, 0, 0, 0.12) 0%, transparent 50%),
+        radial-gradient(circle at 80% 80%, rgba(139, 0, 0, 0.08) 0%, transparent 50%);
+      animation: pulse-glow 8s ease-in-out infinite;
+    }
+
+    @keyframes pulse-glow {
+      0%, 100% { opacity: 0.3; }
+      50% { opacity: 0.6; }
+    }
+
+    .title-container {
+      text-align: center;
+      position: relative;
+      z-index: 2;
+    }
+
+    h1 {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: clamp(3rem, 12vw, 15rem);
+      line-height: 0.85;
+      font-weight: 400;
+      letter-spacing: -0.02em;
+      margin-bottom: 2rem;
+    }
+
+    .title-line {
+      display: block;
+      overflow: hidden;
+    }
+
+    .word {
+      display: inline-block;
+      transform: translateY(120%);
+      animation: slide-up 1.2s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+    }
+
+    .word:nth-child(1) { animation-delay: 0.1s; }
+    .word:nth-child(2) { animation-delay: 0.2s; }
+    .word:nth-child(3) { animation-delay: 0.4s; color: var(--red); }
+    .word:nth-child(4) { animation-delay: 0.6s; }
+
+    @keyframes slide-up {
+      to { transform: translateY(0); }
+    }
+
+    .tagline {
+      font-size: clamp(0.8rem, 1.8vw, 1rem);
+      letter-spacing: 0.5em;
+      text-transform: uppercase;
+      font-weight: 700;
+      opacity: 0;
+      animation: fade-in 1s ease 1.2s forwards;
+    }
+
+    @keyframes fade-in {
+      to { opacity: 0.7; }
+    }
+
+    .scroll-hint {
+      position: absolute;
+      bottom: 5vh;
+      left: 50%;
+      transform: translateX(-50%);
+      font-size: 0.7rem;
+      letter-spacing: 0.3em;
+      text-transform: uppercase;
+      opacity: 0.4;
+      animation: float-hint 2s ease-in-out infinite;
+      cursor: pointer;
+      transition: opacity 0.3s ease;
+    }
+
+    .scroll-hint:hover {
+      opacity: 0.8;
+    }
+
+    @keyframes float-hint {
+      0%, 100% { transform: translateX(-50%) translateY(0); }
+      50% { transform: translateX(-50%) translateY(-10px); }
+    }
+
+    /* Principles Section */
+    .section {
+      position: relative;
+      padding: 15vh 5vw;
+    }
+
+    .principles-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 0;
+      max-width: 1800px;
+      margin: 0 auto;
+    }
+
+    .principle {
+      aspect-ratio: 1;
+      padding: clamp(2rem, 6vw, 5rem);
+      border: 1px solid rgba(234, 234, 229, 0.05);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      position: relative;
+      overflow: hidden;
+      background: var(--void);
+      transition: all 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+      cursor: pointer;
+    }
+
+    .principle::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: var(--red);
+      transform: translateY(100%);
+      transition: transform 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    .principle:hover::before {
+      transform: translateY(0);
+    }
+
+    .principle:hover {
+      border-color: transparent;
+      transform: translateY(-5px);
+    }
+
+    .principle-content {
+      position: relative;
+      z-index: 1;
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .principle-num {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: clamp(4rem, 10vw, 10rem);
+      line-height: 0.8;
+      opacity: 0.1;
+      transition: opacity 0.6s;
+    }
+
+    .principle:hover .principle-num {
+      opacity: 0.2;
+    }
+
+    .principle-text h3 {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: clamp(2rem, 4vw, 4rem);
+      margin-bottom: 1rem;
+      font-weight: 400;
+      transition: transform 0.3s ease;
+    }
+
+    .principle:hover .principle-text h3 {
+      transform: translateX(10px);
+    }
+
+    .principle-text p {
+      font-size: clamp(0.85rem, 1.1vw, 1rem);
+      line-height: 1.6;
+      font-weight: 300;
+      opacity: 0.8;
+    }
+
+    /* Manifesto Section */
+    .manifesto {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      padding: 10vh 5vw;
+      position: relative;
+    }
+
+    .manifesto-inner {
+      max-width: 1400px;
+      margin: 0 auto;
+      width: 100%;
+    }
+
+    .manifesto-title {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: clamp(4rem, 10vw, 12rem);
+      line-height: 0.85;
+      margin-bottom: 5rem;
+      font-weight: 400;
+      opacity: 0;
+      transform: translateY(50px);
+    }
+
+    .manifesto-title.animate {
+      animation: slide-up-manifesto 1s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+    }
+
+    @keyframes slide-up-manifesto {
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    .manifesto-title span {
+      display: block;
+    }
+
+    .manifesto-title .red-word {
+      color: var(--red);
+    }
+
+    .manifesto-body {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 4rem;
+      font-size: clamp(1rem, 1.5vw, 1.3rem);
+      line-height: 1.6;
+      font-weight: 300;
+      margin-bottom: 6rem;
+    }
+
+    .manifesto-body p {
+      margin-bottom: 2rem;
+      opacity: 0;
+      transform: translateY(30px);
+    }
+
+    .manifesto-body p.animate {
+      animation: fade-in-text 0.8s ease forwards;
+    }
+
+    @keyframes fade-in-text {
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    .manifesto-body strong {
+      font-weight: 700;
+      color: var(--red);
+    }
+
+    /* Proof Section */
+    .proof-section {
+      padding: 15vh 5vw;
+      border-top: 1px solid rgba(234, 234, 229, 0.1);
+      border-bottom: 1px solid rgba(234, 234, 229, 0.1);
+    }
+
+    .proof-header {
+      max-width: 1400px;
+      margin: 0 auto 8rem;
+      opacity: 0;
+      transform: translateY(50px);
+    }
+
+    .proof-header.animate {
+      animation: slide-up-manifesto 1s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+    }
+
+    .proof-label {
+      font-size: 0.7rem;
+      letter-spacing: 0.4em;
+      text-transform: uppercase;
+      color: var(--red);
+      margin-bottom: 2rem;
+      font-weight: 700;
+    }
+
+    .proof-title {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: clamp(3rem, 8vw, 8rem);
+      line-height: 0.9;
+      font-weight: 400;
+      margin-bottom: 2rem;
+    }
+
+    .proof-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 1px;
+      background: rgba(234, 234, 229, 0.1);
+      max-width: 1800px;
+      margin: 0 auto;
+    }
+
+    .proof-item {
+      background: var(--void);
+      padding: clamp(2.5rem, 5vw, 5rem);
+      position: relative;
+      overflow: hidden;
+      transition: all 0.5s cubic-bezier(0.16, 1, 0.3, 1);
+      cursor: pointer;
+      opacity: 0;
+      transform: translateY(50px);
+    }
+
+    .proof-item.animate {
+      animation: slide-up-proof 0.8s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+    }
+
+    @keyframes slide-up-proof {
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    .proof-item::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: var(--red);
+      opacity: 0;
+      transition: opacity 0.5s;
+    }
+
+    .proof-item:hover::before {
+      opacity: 0.05;
+    }
+
+    .proof-item:hover {
+      transform: scale(1.02);
+      z-index: 10;
+    }
+
+    .proof-content {
+      position: relative;
+      z-index: 1;
+    }
+
+    .proof-meta {
+      font-size: 0.7rem;
+      text-transform: uppercase;
+      letter-spacing: 0.2em;
+      opacity: 0.5;
+      margin-bottom: 1.5rem;
+    }
+
+    .proof-name {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: clamp(2rem, 4vw, 3.5rem);
+      line-height: 0.9;
+      margin-bottom: 1.5rem;
+      font-weight: 400;
+      transition: color 0.3s ease;
+    }
+
+    .proof-item:hover .proof-name {
+      color: var(--red);
+    }
+
+    .proof-desc {
+      font-size: clamp(0.85rem, 1vw, 0.95rem);
+      line-height: 1.6;
+      opacity: 0.7;
+      margin-bottom: 2rem;
+    }
+
+    .proof-tag {
+      display: inline-block;
+      padding: 0.4rem 1rem;
+      border: 1px solid rgba(234, 234, 229, 0.2);
+      font-size: 0.7rem;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      transition: all 0.3s ease;
+    }
+
+    .proof-item:hover .proof-tag {
+      border-color: var(--red);
+      color: var(--red);
+    }
+
+    /* CTA Section */
+    .cta-zone {
+      text-align: center;
+      padding: 15vh 5vw;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .cta-intro {
+      max-width: 800px;
+      font-size: clamp(1.2rem, 2.5vw, 2rem);
+      line-height: 1.4;
+      font-weight: 300;
+      margin-bottom: 6rem;
+      opacity: 0;
+      transform: translateY(50px);
+    }
+
+    .cta-intro.animate {
+      animation: slide-up-manifesto 1s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+    }
+
+    .cta-button {
+      display: inline-block;
+      padding: 1.5rem 4rem;
+      background: transparent;
+      color: var(--light);
+      border: 2px solid var(--light);
+      font-size: 0.8rem;
+      font-weight: 900;
+      letter-spacing: 0.3em;
+      text-transform: uppercase;
+      cursor: pointer;
+      position: relative;
+      overflow: hidden;
+      transition: all 0.5s cubic-bezier(0.16, 1, 0.3, 1);
+      text-decoration: none;
+      opacity: 0;
+      transform: translateY(50px);
+    }
+
+    .cta-button.animate {
+      animation: slide-up-manifesto 1s cubic-bezier(0.16, 1, 0.3, 1) 0.3s forwards;
+    }
+
+    .cta-button::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: var(--red);
+      transform: translateX(-100%);
+      transition: transform 0.5s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    .cta-button:hover::before {
+      transform: translateX(0);
+    }
+
+    .cta-button:hover {
+      border-color: var(--red);
+      transform: translateY(-2px);
+    }
+
+    .cta-button span {
+      position: relative;
+      z-index: 1;
+    }
+
+    /* Impact Message */
+    .impact-message {
+      position: fixed;
+      inset: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      opacity: 0;
+      pointer-events: none;
+      z-index: 9999;
+      transition: all 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+      background: rgba(10, 10, 10, 0.95);
+    }
+
+    .impact-message.active {
+      opacity: 1;
+    }
+
+    .impact-message.blood-fade {
+      background: var(--red);
+      opacity: 1;
+    }
+
+    .impact-text {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: clamp(2.5rem, 8vw, 10rem);
+      line-height: 0.9;
+      text-align: center;
+      color: var(--red);
+      transition: opacity 0.5s;
+    }
+
+    .impact-message.blood-fade .impact-text {
+      opacity: 0;
+    }
+
+    /* Blood Effects */
+    .blood-drop {
+      position: fixed;
+      width: 3px;
+      height: 3px;
+      background: var(--red);
+      border-radius: 50%;
+      pointer-events: none;
+      animation: drop 1.5s ease-out forwards;
+      z-index: 999;
+    }
+
+    @keyframes drop {
+      0% {
+        transform: translate(0, 0) scale(1);
+        opacity: 1;
+      }
+      100% {
+        transform: translate(var(--tx), var(--ty)) scale(0);
+        opacity: 0;
+      }
+    }
+
+    .blood-splash {
+      position: fixed;
+      pointer-events: none;
+      z-index: 10000;
+      animation: splash 0.8s ease-out forwards;
+    }
+
+    @keyframes splash {
+      0% {
+        transform: scale(0) rotate(0deg);
+        opacity: 1;
+      }
+      100% {
+        transform: scale(2) rotate(180deg);
+        opacity: 0;
+      }
+    }
+
+    /* Cookie Consent Banner */
+    .cookie-consent {
+      position: fixed;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      background: rgba(10, 10, 10, 0.95);
+      backdrop-filter: blur(10px);
+      padding: 1rem 2rem;
+      border-top: 1px solid rgba(234, 234, 229, 0.1);
+      z-index: 10001;
+      transform: translateY(100%);
+      transition: transform 0.3s ease;
+    }
+
+    .cookie-consent.show {
+      transform: translateY(0);
+    }
+
+    .cookie-content {
+      max-width: 1200px;
+      margin: 0 auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 1rem;
+      flex-wrap: wrap;
+    }
+
+    .cookie-text {
+      font-size: 0.85rem;
+      opacity: 0.8;
+    }
+
+    .cookie-text a {
+      color: var(--red);
+      text-decoration: none;
+      font-weight: 700;
+    }
+
+    .cookie-text a:hover {
+      text-decoration: underline;
+    }
+
+    .cookie-buttons {
+      display: flex;
+      gap: 1rem;
+    }
+
+    .cookie-btn {
+      padding: 0.5rem 1.5rem;
+      border: 1px solid var(--light);
+      background: transparent;
+      color: var(--light);
+      font-size: 0.8rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      cursor: pointer;
+      transition: all 0.3s ease;
+    }
+
+    .cookie-btn.primary {
+      background: var(--red);
+      border-color: var(--red);
+    }
+
+    .cookie-btn:hover {
+      transform: translateY(-2px);
+      opacity: 0.8;
+    }
+
+    /* Responsive Design */
+    @media (max-width: 968px) {
+      .principles-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .principle {
+        aspect-ratio: auto;
+        min-height: 50vh;
+      }
+
+      .manifesto-body {
+        grid-template-columns: 1fr;
+        gap: 2rem;
+      }
+
+      .proof-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .cursor {
+        display: none;
+      }
+
+      h1 {
+        font-size: clamp(2.5rem, 10vw, 8rem);
+      }
+
+      .cta-button {
+        padding: 1.2rem 2.5rem;
+        font-size: 0.75rem;
+      }
+
+      .cookie-content {
+        flex-direction: column;
+        text-align: center;
+      }
+    }
+
+    @media (max-width: 480px) {
+      .hero {
+        padding: 0 1rem;
+      }
+
+      .section {
+        padding: 10vh 1rem;
+      }
+
+      .manifesto {
+        padding: 10vh 1rem;
+      }
+
+      .proof-section {
+        padding: 10vh 1rem;
+      }
+
+      .cta-zone {
+        padding: 10vh 1rem;
+      }
+
+      .principle {
+        padding: 2rem;
+      }
+
+      .proof-item {
+        padding: 2rem;
+      }
+
+      .cookie-buttons {
+        flex-direction: column;
+        width: 100%;
+      }
+
+      .cookie-btn {
+        width: 100%;
+      }
+    }
+
+    /* Accessibility */
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+      }
+    }
+
+    /* Focus styles for keyboard navigation */
+    .principle:focus,
+    .proof-item:focus,
+    .cta-button:focus,
+    .cookie-btn:focus {
+      outline: 2px solid var(--red);
+      outline-offset: 2px;
+    }
+
+    /* Loading animation */
+    .loading {
+      position: fixed;
+      inset: 0;
+      background: var(--void);
+      z-index: 10002;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: opacity 0.5s ease;
+    }
+
+    .loading.hide {
+      opacity: 0;
+      pointer-events: none;
+    }
+
+    .loading-text {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: 2rem;
+      color: var(--red);
+      animation: pulse 1.5s ease-in-out infinite;
+    }
+
+    @keyframes pulse {
+      0%, 100% { opacity: 0.3; }
+      50% { opacity: 1; }
+    }
+  </style>
+<script src="https://www.kimi.com/sdk-seed.js" defer=""></script><script src="https://statics.moonshot.cn/sdk/preview-widgets.min.js?v=1" async=""></script><style>:is([id*='google_ads_iframe'],[id*='taboola-'],.taboolaHeight,.taboola-placeholder,#top-ad,#credential_picker_container,#credentials-picker-container,#credential_picker_iframe,[id*='google-one-tap-iframe'],#google-one-tap-popup-container,.google-one-tap__module,.google-one-tap-modal-div,#amp_floatingAdDiv,#ez-content-blocker-container) {display:none!important;min-height:0!important;height:0!important;}</style>
+    <style>
+      .kimi-brand-container {
+        position: fixed;
+        bottom: 16px;
+        right: 16px;
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        z-index: 99999999;
+        transition: opacity 0.3s ease;
+      }
+
+      .kimi-brand-close-icon {
+        cursor: pointer;
+        border-radius: 50%;
+        width: 26px;
+        height: 26px;
+        background: rgba(69, 69, 69, 0.70);
+        display: none;
+        align-items: center;
+        justify-content: center;
+        border: 0.5px solid rgba(255, 255, 255, 0.15);
+      }
+
+      .kimi-brand-container:hover .kimi-brand-close-icon {
+        display: flex;
+      }
+
+      .kimi-brand-link {
+        background: #000;
+        color: white;
+        padding: 4px 6px 4px 4px;
+        border-radius: 16px;
+        font-family: Arial, sans-serif;
+        font-size: 12px;
+        line-height: 18px;
+        cursor: pointer;
+        display: flex;
+        align-items: center;
+        gap: 4px;
+        border: 0.5px solid rgba(255, 255, 255, 0.15);
+        text-decoration: none;
+      }
+
+      .kimi-brand-container:hover .kimi-brand-icon {
+        width: 16px;
+      }
+
+      .kimi-brand-icon {
+        width: 0;
+        overflow: hidden;
+        transition: width 0.3s ease;
+        pointer-events: none;
+      }
+
+      .kimi-brand-avatar {
+        width: 18px;
+        height: 18px;
+        border: 0.5px solid rgba(255, 255, 255, 0.15);
+        border-radius: 50%;
+      }
+    </style>
+  </head>
+<body>
+  <!-- Loading Screen -->
+  <div class="loading hide" id="loading">
+    <div class="loading-text">LOADING</div>
+  </div>
+
+  <!-- Skip to content link -->
+  <a href="#main" class="skip-link">Skip to main content</a>
+
+  <div class="grain"></div>
+  <div class="cursor" style="left: 16px; top: 430px;"></div>
+
+  <!-- Main Content -->
+  <main id="main">
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+      <div class="title-container">
+        <h1>
+          <span class="title-line">
+            <span class="word">THE</span>
+          </span>
+          <span class="title-line">
+            <span class="word">MOST</span>
+            <span class="word">BEAUTIFUL</span>
+          </span>
+          <span class="title-line">
+            <span class="word">MISTAKE</span>
+          </span>
+        </h1>
+        <p class="tagline">WHERE LOGIC DIES</p>
+      </div>
+      <div class="scroll-hint" onclick="scrollToSection('principles')" role="button" tabindex="0" aria-label="Scroll to content">↓ SCROLL</div>
+    </section>
+
+    <!-- Principles Section -->
+    <section class="section" id="principles">
+      <div class="principles-grid">
+        <div class="principle" tabindex="0" role="button" aria-label="Rebel principle: Conformity is death. Break the rules they built to contain you.">
+          <div class="principle-content">
+            <div class="principle-num">01</div>
+            <div class="principle-text">
+              <h3>REBEL</h3>
+              <p>Conformity is death. Break the rules they built to contain you. The extraordinary is born in defiance.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="principle" tabindex="0" role="button" aria-label="Trust principle: Your gut speaks truth your brain will never grasp.">
+          <div class="principle-content">
+            <div class="principle-num">02</div>
+            <div class="principle-text">
+              <h3>TRUST</h3>
+              <p>Your gut speaks truth your brain will never grasp. Stop calculating. Stop justifying. Just move.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="principle" tabindex="0" role="button" aria-label="Burn principle: Love without limits. Give everything. Let it consume you.">
+          <div class="principle-content">
+            <div class="principle-num">03</div>
+            <div class="principle-text">
+              <h3>BURN</h3>
+              <p>Love without limits. Give everything. Let it consume you. This is the only currency that matters.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Manifesto Section -->
+    <section class="manifesto" id="manifesto">
+      <div class="manifesto-inner">
+        <h2 class="manifesto-title animate">
+          <span>NO</span>
+          <span class="red-word">REGRETS</span>
+        </h2>
+        <div class="manifesto-body">
+          <div>
+            <p class="animate">They want you measured. Controlled. Predictable. They want you to calculate every risk, weigh every option, choose safety over soul.</p>
+
+            <p class="animate"><strong>Reject it all.</strong></p>
+
+            <p class="animate">The beautiful mistake is choosing chaos over comfort. It's burning bridges to light your way forward. It's loving so hard it transforms you.</p>
+          </div>
+          <div>
+            <p class="animate">It's trusting yourself when everyone says you're wrong.</p>
+
+            <p class="animate">You will fail. You will hurt. You will be called reckless, foolish, impossible.</p>
+
+            <p class="animate"><strong>Perfect.</strong></p>
+
+            <p class="animate">Because in that destruction lies the only truth worth living: you chose yourself. You chose the irrational path. And that makes all the difference.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Proof Section -->
+    <section class="proof-section" id="proof">
+      <div class="proof-header animate">
+        <div class="proof-label">// PROOF OF CONCEPT</div>
+        <h2 class="proof-title">THE WORK</h2>
+      </div>
+      <div class="proof-grid">
+        <div class="proof-item animate" tabindex="0" role="button" aria-label="BurningHouse: Agency foundation and strategy">
+          <div class="proof-content">
+            <div class="proof-meta">REF: 001 / AGENCY FOUNDATION</div>
+            <h3 class="proof-name">BURNINGHOUSE</h3>
+            <p class="proof-desc">Founded and developed the agency's artist-first ethos, brand identity, and long-term market positioning. Built from rebellion.</p>
+            <span class="proof-tag">STRATEGY / ETHOS</span>
+          </div>
+        </div>
+
+        <div class="proof-item animate" tabindex="0" role="button" aria-label="The Adult Li(F)e: Content development and narrative strategy">
+          <div class="proof-content">
+            <div class="proof-meta">REF: 002 / CONTENT DEVELOPMENT</div>
+            <h3 class="proof-name">THE ADULT LI(F)E</h3>
+            <p class="proof-desc">Original drama series and sonic narrative strategy. Raw, unfiltered storytelling meets calculated cultural impact.</p>
+            <span class="proof-tag">STRATEGY / NARRATIVE</span>
+          </div>
+        </div>
+
+        <div class="proof-item animate" tabindex="0" role="button" aria-label="Madre: Film score and music supervision">
+          <div class="proof-content">
+            <div class="proof-meta">REF: 003 / FILM SCORE</div>
+            <h3 class="proof-name">MADRE</h3>
+            <p class="proof-desc">Executive music sourcing and license clearance for feature film. Every note served the story, not the algorithm.</p>
+            <span class="proof-tag">SUPERVISION</span>
+          </div>
+        </div>
+
+        <div class="proof-item animate" tabindex="0" role="button" aria-label="Andrómeda by LHARA: Music launch and PR campaign">
+          <div class="proof-content">
+            <div class="proof-meta">REF: 004 / MUSIC LAUNCH</div>
+            <h3 class="proof-name">ANDRÓMEDA by LHARA</h3>
+            <p class="proof-desc">Full 360° PR and marketing campaign. Magazine covers, listening parties, cultural moment creation.</p>
+            <span class="proof-tag">PR / EVENTS</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-zone" id="cta">
+      <div class="cta-intro animate">
+        This isn't philosophy. <strong style="color: var(--red);">This is how I work.</strong> For a decade, I've transformed rebellion into strategy, chaos into cultural movements, and gut instinct into sonic identities that shift the zeitgeist.
+      </div>
+      <a href="https://www.viccoronado.com" class="cta-button animate" onclick="unleashChaos(event)" target="_blank" rel="noopener noreferrer" aria-label="Visit VIC's official website">
+        <span>EMBRACE THE CHAOS</span>
+      </a>
+    </section>
+  </main>
+
+  <!-- Impact Message -->
+  <div class="impact-message" id="impactMessage" role="alert" aria-live="assertive">
+    <div class="impact-text">
+      BEAUTIFUL<br>DESTRUCTION<br>INITIATED
+    </div>
+  </div>
+
+  <!-- Cookie Consent Banner -->
+  <div class="cookie-consent show" id="cookieConsent" role="banner" aria-label="Cookie consent">
+    <div class="cookie-content">
+      <div class="cookie-text">
+        <p>This website uses minimal cookies to enhance your experience. By continuing, you agree to our <a href="/privacy-policy" target="_blank" rel="noopener">Privacy Policy</a>.</p>
+      </div>
+      <div class="cookie-buttons">
+        <button class="cookie-btn" onclick="rejectCookies()" aria-label="Reject cookies">Reject</button>
+        <button class="cookie-btn primary" onclick="acceptCookies()" aria-label="Accept cookies">Accept</button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    // Loading screen
+    window.addEventListener('load', () => {
+      const loading = document.getElementById('loading');
+      loading.classList.add('hide');
+      
+      // Check for cookie consent
+      if (!localStorage.getItem('cookieConsent')) {
+        setTimeout(() => {
+          document.getElementById('cookieConsent').classList.add('show');
+        }, 2000);
+      }
+    });
+
+    // Cookie consent functions
+    function acceptCookies() {
+      localStorage.setItem('cookieConsent', 'accepted');
+      document.getElementById('cookieConsent').classList.remove('show');
+      // Here you would initialize analytics
+      initializeAnalytics();
+    }
+
+    function rejectCookies() {
+      localStorage.setItem('cookieConsent', 'rejected');
+      document.getElementById('cookieConsent').classList.remove('show');
+    }
+
+    // Analytics placeholder
+    function initializeAnalytics() {
+      // Initialize Google Analytics or other tracking
+      console.log('Analytics initialized');
+    }
+
+    // Custom cursor
+    const cursor = document.querySelector('.cursor');
+    let mouseX = 0, mouseY = 0;
+
+    document.addEventListener('mousemove', (e) => {
+      mouseX = e.clientX;
+      mouseY = e.clientY;
+      cursor.style.left = mouseX + 'px';
+      cursor.style.top = mouseY + 'px';
+    });
+
+    // Cursor hover effects
+    const hoverElements = document.querySelectorAll('.principle, .proof-item, .cta-button, .cookie-btn');
+    hoverElements.forEach(el => {
+      el.addEventListener('mouseenter', () => cursor.classList.add('hover'));
+      el.addEventListener('mouseleave', () => cursor.classList.remove('hover'));
+    });
+
+    // Smooth scroll to section
+    function scrollToSection(sectionId) {
+      const section = document.getElementById(sectionId);
+      section.scrollIntoView({ behavior: 'smooth' });
+    }
+
+    // Scroll-triggered animations
+    const observerOptions = {
+      threshold: 0.1,
+      rootMargin: '0px 0px -50px 0px'
+    };
+
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          if (entry.target.classList.contains('manifesto-title')) {
+            entry.target.classList.add('animate');
+            
+            // Animate manifesto paragraphs with stagger
+            const paragraphs = entry.target.parentElement.querySelectorAll('.manifesto-body p');
+            paragraphs.forEach((p, index) => {
+              setTimeout(() => {
+                p.classList.add('animate');
+              }, index * 200);
+            });
+          } else if (entry.target.classList.contains('proof-header')) {
+            entry.target.classList.add('animate');
+          } else if (entry.target.classList.contains('proof-item')) {
+            entry.target.classList.add('animate');
+          } else if (entry.target.classList.contains('cta-intro')) {
+            entry.target.classList.add('animate');
+            
+            // Animate CTA button after intro
+            setTimeout(() => {
+              const ctaButton = document.querySelector('.cta-button');
+              ctaButton.classList.add('animate');
+            }, 500);
+          }
+        }
+      });
+    }, observerOptions);
+
+    // Observe elements for animation
+    document.addEventListener('DOMContentLoaded', () => {
+      const manifestoTitle = document.querySelector('.manifesto-title');
+      const proofHeader = document.querySelector('.proof-header');
+      const proofItems = document.querySelectorAll('.proof-item');
+      const ctaIntro = document.querySelector('.cta-intro');
+
+      if (manifestoTitle) observer.observe(manifestoTitle);
+      if (proofHeader) observer.observe(proofHeader);
+      proofItems.forEach(item => observer.observe(item));
+      if (ctaIntro) observer.observe(ctaIntro);
+    });
+
+    // Blood effects
+    let bloodEnabled = true;
+    let bloodCooldown = false;
+
+    function createBlood(x, y, isChaos = false) {
+      if (!bloodEnabled || bloodCooldown) return;
+      
+      const drop = document.createElement('div');
+      drop.className = 'blood-drop';
+      drop.style.left = x + 'px';
+      drop.style.top = y + 'px';
+      
+      const tx = (Math.random() - 0.5) * (isChaos ? 300 : 200);
+      const ty = Math.random() * (isChaos ? 400 : 300) + 100;
+      
+      drop.style.setProperty('--tx', tx + 'px');
+      drop.style.setProperty('--ty', ty + 'px');
+      
+      document.body.appendChild(drop);
+      
+      setTimeout(() => {
+        if (drop.parentNode) drop.remove();
+      }, 1500);
+
+      // Prevent blood spam
+      if (!isChaos) {
+        bloodCooldown = true;
+        setTimeout(() => {
+          bloodCooldown = false;
+        }, 100);
+      }
+    }
+
+    // Mouse move blood drops (reduced frequency)
+    document.addEventListener('mousemove', (e) => {
+      if (Math.random() > 0.98) {
+        createBlood(e.clientX, e.clientY);
+      }
+    });
+
+    // Scroll blood drops (reduced frequency)
+    let ticking = false;
+    document.addEventListener('scroll', () => {
+      if (!ticking) {
+        window.requestAnimationFrame(() => {
+          if (Math.random() > 0.97) {
+            const x = Math.random() * window.innerWidth;
+            const y = window.scrollY + Math.random() * window.innerHeight;
+            createBlood(x, y);
+          }
+          ticking = false;
+        });
+        ticking = true;
+      }
+    });
+
+    // Chaos unleashed function
+    function unleashChaos(e) {
+      e.preventDefault();
+      const link = e.currentTarget.href;
+      const message = document.getElementById('impactMessage');
+      
+      // Disable normal blood during chaos
+      bloodEnabled = false;
+      
+      // Show impact message
+      message.classList.add('active');
+      
+      // Create blood explosion
+      for (let i = 0; i < 80; i++) {
+        setTimeout(() => {
+          const x = Math.random() * window.innerWidth;
+          const y = Math.random() * window.innerHeight;
+          createBlood(x, y, true);
+        }, i * 15);
+      }
+      
+      // Create splash effect
+      setTimeout(() => {
+        message.classList.add('blood-fade');
+        const splashShapes = ['●', '◆', '■', '▲', '▼'];
+        
+        for (let i = 0; i < 25; i++) {
+          setTimeout(() => {
+            const splash = document.createElement('div');
+            splash.className = 'blood-splash';
+            splash.textContent = splashShapes[Math.floor(Math.random() * splashShapes.length)];
+            splash.style.left = Math.random() * window.innerWidth + 'px';
+            splash.style.top = Math.random() * window.innerHeight + 'px';
+            splash.style.fontSize = (Math.random() * 80 + 40) + 'px';
+            splash.style.color = Math.random() > 0.5 ? '#8B0000' : '#5C0000';
+            document.body.appendChild(splash);
+            
+            setTimeout(() => {
+              if (splash.parentNode) splash.remove();
+            }, 800);
+          }, i * 40);
+        }
+      }, 1200);
+      
+      // Navigate after animation
+      setTimeout(() => {
+        window.open(link, '_blank');
+        
+        // Reset
+        setTimeout(() => {
+          message.classList.remove('active', 'blood-fade');
+          bloodEnabled = true;
+        }, 500);
+      }, 2500);
+    }
+
+    // Keyboard navigation
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Enter' || e.key === ' ') {
+        const focused = document.activeElement;
+        if (focused.classList.contains('principle') || focused.classList.contains('proof-item')) {
+          focused.style.transform = 'scale(0.95)';
+          setTimeout(() => {
+            focused.style.transform = '';
+          }, 150);
+        }
+      }
+    });
+
+    // Performance optimization: Reduce animations on low-end devices
+    if (navigator.hardwareConcurrency && navigator.hardwareConcurrency <= 2) {
+      document.documentElement.style.setProperty('--animation-duration', '0.3s');
+    }
+
+    // Smooth scroll polyfill for older browsers
+    if (!('scrollBehavior' in document.documentElement.style)) {
+      const smoothScrollPolyfill = document.createElement('script');
+      smoothScrollPolyfill.src = 'https://cdn.jsdelivr.net/gh/iamdustan/smoothscroll@master/src/smoothscroll.js';
+      document.head.appendChild(smoothScrollPolyfill);
+    }
+  </script>
+
+
+  
+    </body></html>
+<head>
+  <!-- Primary Meta Tags -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  
+  <!-- SEO Meta Tags -->
+  <title>VIC - The Most Beautiful Mistake | Creative Strategy &amp; Cultural Impact</title>
+  <meta name="title" content="VIC - The Most Beautiful Mistake | Creative Strategy &amp; Cultural Impact">
+  <meta name="description" content="Transforming rebellion into strategy, chaos into cultural movements. A decade of sonic identities that shift the zeitgeist. Based in Mexico City.">
+  <meta name="keywords" content="creative strategy, cultural impact, music supervision, sonic identity, artist development, Mexico City, VIC, BurningHouse">
+  <meta name="author" content="VIC">
+  <meta name="robots" content="index, follow">
+  
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://viccoronado.com/">
+  <meta property="og:title" content="VIC - The Most Beautiful Mistake | Creative Strategy &amp; Cultural Impact">
+  <meta property="og:description" content="Transforming rebellion into strategy, chaos into cultural movements. A decade of sonic identities that shift the zeitgeist.">
+  <meta property="og:image" content="https://viccoronado.com/og-image.jpg">
+  <meta property="og:site_name" content="VIC - The Most Beautiful Mistake">
+  <meta property="og:locale" content="en_US">
+  
+  <!-- Twitter -->
+  <meta property="twitter:card" content="summary_large_image">
+  <meta property="twitter:url" content="https://viccoronado.com/">
+  <meta property="twitter:title" content="VIC - The Most Beautiful Mistake | Creative Strategy &amp; Cultural Impact">
+  <meta property="twitter:description" content="Transforming rebellion into strategy, chaos into cultural movements.">
+  <meta property="twitter:image" content="https://viccoronado.com/og-image.jpg">
+  <meta name="twitter:creator" content="@viccoronado">
+  
+  <!-- Canonical URL -->
+  <link rel="canonical" href="https://viccoronado.com/">
+  
+  <!-- Favicon -->
+  <link rel="icon" type="image/x-icon" href="/favicon.ico">
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+  <link rel="manifest" href="/site.webmanifest">
+  
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.loli.net">
+  <link rel="preconnect" href="https://gstatic.loli.net" crossorigin="">
+  <link href="https://fonts.loli.net/css2?family=Bebas+Neue&amp;family=Inter:wght@300;400;700;900&amp;display=swap" rel="stylesheet">
+  
+  <!-- Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "VIC",
+    "url": "https://viccoronado.com",
+    "sameAs": [
+      "https://www.linkedin.com/in/viccoronado",
+      "https://www.instagram.com/viccoronado",
+      "https://twitter.com/viccoronado"
+    ],
+    "jobTitle": "Creative Strategist & Cultural Impact Specialist",
+    "worksFor": {
+      "@type": "Organization",
+      "name": "BurningHouse",
+      "description": "Artist-first creative agency"
+    },
+    "description": "Transforming rebellion into strategy, chaos into cultural movements",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Mexico City",
+      "addressCountry": "MX"
+    }
+  }
+  </script>
+  
+  <style>
+    :root {
+      --red: #8B0000;
+      --void: #0A0A0A;
+      --light: #EAEAE5;
+      --dark-red: #5C0000;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      background: var(--void);
+      color: var(--light);
+      overflow-x: hidden;
+      line-height: 1.6;
+    }
+
+    /* Grain Effect */
+    .grain {
+      position: fixed;
+      inset: 0;
+      background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 400 400' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)' opacity='0.02'/%3E%3C/svg%3E");
+      pointer-events: none;
+      z-index: 1000;
+      mix-blend-mode: overlay;
+    }
+
+    /* Custom Cursor */
+    .cursor {
+      position: fixed;
+      width: 20px;
+      height: 20px;
+      border: 2px solid var(--red);
+      border-radius: 50%;
+      pointer-events: none;
+      z-index: 9999;
+      transform: translate(-50%, -50%);
+      transition: transform 0.1s ease-out, opacity 0.2s ease;
+      opacity: 0.7;
+    }
+
+    .cursor.hover {
+      transform: translate(-50%, -50%) scale(1.5);
+      opacity: 1;
+    }
+
+    /* Skip to content link for accessibility */
+    .skip-link {
+      position: absolute;
+      top: -40px;
+      left: 0;
+      background: var(--red);
+      color: var(--light);
+      padding: 8px;
+      text-decoration: none;
+      z-index: 10000;
+      font-size: 0.8rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+    }
+
+    .skip-link:focus {
+      top: 0;
+    }
+
+    /* Hero Section */
+    .hero {
+      height: 100vh;
+      position: relative;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+    }
+
+    .hero::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background:
+        radial-gradient(circle at 20% 50%, rgba(139, 0, 0, 0.12) 0%, transparent 50%),
+        radial-gradient(circle at 80% 80%, rgba(139, 0, 0, 0.08) 0%, transparent 50%);
+      animation: pulse-glow 8s ease-in-out infinite;
+    }
+
+    @keyframes pulse-glow {
+      0%, 100% { opacity: 0.3; }
+      50% { opacity: 0.6; }
+    }
+
+    .title-container {
+      text-align: center;
+      position: relative;
+      z-index: 2;
+    }
+
+    h1 {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: clamp(3rem, 12vw, 15rem);
+      line-height: 0.85;
+      font-weight: 400;
+      letter-spacing: -0.02em;
+      margin-bottom: 2rem;
+    }
+
+    .title-line {
+      display: block;
+      overflow: hidden;
+    }
+
+    .word {
+      display: inline-block;
+      transform: translateY(120%);
+      animation: slide-up 1.2s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+    }
+
+    .word:nth-child(1) { animation-delay: 0.1s; }
+    .word:nth-child(2) { animation-delay: 0.2s; }
+    .word:nth-child(3) { animation-delay: 0.4s; color: var(--red); }
+    .word:nth-child(4) { animation-delay: 0.6s; }
+
+    @keyframes slide-up {
+      to { transform: translateY(0); }
+    }
+
+    .tagline {
+      font-size: clamp(0.8rem, 1.8vw, 1rem);
+      letter-spacing: 0.5em;
+      text-transform: uppercase;
+      font-weight: 700;
+      opacity: 0;
+      animation: fade-in 1s ease 1.2s forwards;
+    }
+
+    @keyframes fade-in {
+      to { opacity: 0.7; }
+    }
+
+    .scroll-hint {
+      position: absolute;
+      bottom: 5vh;
+      left: 50%;
+      transform: translateX(-50%);
+      font-size: 0.7rem;
+      letter-spacing: 0.3em;
+      text-transform: uppercase;
+      opacity: 0.4;
+      animation: float-hint 2s ease-in-out infinite;
+      cursor: pointer;
+      transition: opacity 0.3s ease;
+    }
+
+    .scroll-hint:hover {
+      opacity: 0.8;
+    }
+
+    @keyframes float-hint {
+      0%, 100% { transform: translateX(-50%) translateY(0); }
+      50% { transform: translateX(-50%) translateY(-10px); }
+    }
+
+    /* Principles Section */
+    .section {
+      position: relative;
+      padding: 15vh 5vw;
+    }
+
+    .principles-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 0;
+      max-width: 1800px;
+      margin: 0 auto;
+    }
+
+    .principle {
+      aspect-ratio: 1;
+      padding: clamp(2rem, 6vw, 5rem);
+      border: 1px solid rgba(234, 234, 229, 0.05);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      position: relative;
+      overflow: hidden;
+      background: var(--void);
+      transition: all 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+      cursor: pointer;
+    }
+
+    .principle::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: var(--red);
+      transform: translateY(100%);
+      transition: transform 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    .principle:hover::before {
+      transform: translateY(0);
+    }
+
+    .principle:hover {
+      border-color: transparent;
+      transform: translateY(-5px);
+    }
+
+    .principle-content {
+      position: relative;
+      z-index: 1;
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .principle-num {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: clamp(4rem, 10vw, 10rem);
+      line-height: 0.8;
+      opacity: 0.1;
+      transition: opacity 0.6s;
+    }
+
+    .principle:hover .principle-num {
+      opacity: 0.2;
+    }
+
+    .principle-text h3 {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: clamp(2rem, 4vw, 4rem);
+      margin-bottom: 1rem;
+      font-weight: 400;
+      transition: transform 0.3s ease;
+    }
+
+    .principle:hover .principle-text h3 {
+      transform: translateX(10px);
+    }
+
+    .principle-text p {
+      font-size: clamp(0.85rem, 1.1vw, 1rem);
+      line-height: 1.6;
+      font-weight: 300;
+      opacity: 0.8;
+    }
+
+    /* Manifesto Section */
+    .manifesto {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      padding: 10vh 5vw;
+      position: relative;
+    }
+
+    .manifesto-inner {
+      max-width: 1400px;
+      margin: 0 auto;
+      width: 100%;
+    }
+
+    .manifesto-title {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: clamp(4rem, 10vw, 12rem);
+      line-height: 0.85;
+      margin-bottom: 5rem;
+      font-weight: 400;
+      opacity: 0;
+      transform: translateY(50px);
+    }
+
+    .manifesto-title.animate {
+      animation: slide-up-manifesto 1s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+    }
+
+    @keyframes slide-up-manifesto {
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    .manifesto-title span {
+      display: block;
+    }
+
+    .manifesto-title .red-word {
+      color: var(--red);
+    }
+
+    .manifesto-body {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 4rem;
+      font-size: clamp(1rem, 1.5vw, 1.3rem);
+      line-height: 1.6;
+      font-weight: 300;
+      margin-bottom: 6rem;
+    }
+
+    .manifesto-body p {
+      margin-bottom: 2rem;
+      opacity: 0;
+      transform: translateY(30px);
+    }
+
+    .manifesto-body p.animate {
+      animation: fade-in-text 0.8s ease forwards;
+    }
+
+    @keyframes fade-in-text {
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    .manifesto-body strong {
+      font-weight: 700;
+      color: var(--red);
+    }
+
+    /* Proof Section */
+    .proof-section {
+      padding: 15vh 5vw;
+      border-top: 1px solid rgba(234, 234, 229, 0.1);
+      border-bottom: 1px solid rgba(234, 234, 229, 0.1);
+    }
+
+    .proof-header {
+      max-width: 1400px;
+      margin: 0 auto 8rem;
+      opacity: 0;
+      transform: translateY(50px);
+    }
+
+    .proof-header.animate {
+      animation: slide-up-manifesto 1s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+    }
+
+    .proof-label {
+      font-size: 0.7rem;
+      letter-spacing: 0.4em;
+      text-transform: uppercase;
+      color: var(--red);
+      margin-bottom: 2rem;
+      font-weight: 700;
+    }
+
+    .proof-title {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: clamp(3rem, 8vw, 8rem);
+      line-height: 0.9;
+      font-weight: 400;
+      margin-bottom: 2rem;
+    }
+
+    .proof-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 1px;
+      background: rgba(234, 234, 229, 0.1);
+      max-width: 1800px;
+      margin: 0 auto;
+    }
+
+    .proof-item {
+      background: var(--void);
+      padding: clamp(2.5rem, 5vw, 5rem);
+      position: relative;
+      overflow: hidden;
+      transition: all 0.5s cubic-bezier(0.16, 1, 0.3, 1);
+      cursor: pointer;
+      opacity: 0;
+      transform: translateY(50px);
+    }
+
+    .proof-item.animate {
+      animation: slide-up-proof 0.8s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+    }
+
+    @keyframes slide-up-proof {
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    .proof-item::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: var(--red);
+      opacity: 0;
+      transition: opacity 0.5s;
+    }
+
+    .proof-item:hover::before {
+      opacity: 0.05;
+    }
+
+    .proof-item:hover {
+      transform: scale(1.02);
+      z-index: 10;
+    }
+
+    .proof-content {
+      position: relative;
+      z-index: 1;
+    }
+
+    .proof-meta {
+      font-size: 0.7rem;
+      text-transform: uppercase;
+      letter-spacing: 0.2em;
+      opacity: 0.5;
+      margin-bottom: 1.5rem;
+    }
+
+    .proof-name {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: clamp(2rem, 4vw, 3.5rem);
+      line-height: 0.9;
+      margin-bottom: 1.5rem;
+      font-weight: 400;
+      transition: color 0.3s ease;
+    }
+
+    .proof-item:hover .proof-name {
+      color: var(--red);
+    }
+
+    .proof-desc {
+      font-size: clamp(0.85rem, 1vw, 0.95rem);
+      line-height: 1.6;
+      opacity: 0.7;
+      margin-bottom: 2rem;
+    }
+
+    .proof-tag {
+      display: inline-block;
+      padding: 0.4rem 1rem;
+      border: 1px solid rgba(234, 234, 229, 0.2);
+      font-size: 0.7rem;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      transition: all 0.3s ease;
+    }
+
+    .proof-item:hover .proof-tag {
+      border-color: var(--red);
+      color: var(--red);
+    }
+
+    /* CTA Section */
+    .cta-zone {
+      text-align: center;
+      padding: 15vh 5vw;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .cta-intro {
+      max-width: 800px;
+      font-size: clamp(1.2rem, 2.5vw, 2rem);
+      line-height: 1.4;
+      font-weight: 300;
+      margin-bottom: 6rem;
+      opacity: 0;
+      transform: translateY(50px);
+    }
+
+    .cta-intro.animate {
+      animation: slide-up-manifesto 1s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+    }
+
+    .cta-button {
+      display: inline-block;
+      padding: 1.5rem 4rem;
+      background: transparent;
+      color: var(--light);
+      border: 2px solid var(--light);
+      font-size: 0.8rem;
+      font-weight: 900;
+      letter-spacing: 0.3em;
+      text-transform: uppercase;
+      cursor: pointer;
+      position: relative;
+      overflow: hidden;
+      transition: all 0.5s cubic-bezier(0.16, 1, 0.3, 1);
+      text-decoration: none;
+      opacity: 0;
+      transform: translateY(50px);
+    }
+
+    .cta-button.animate {
+      animation: slide-up-manifesto 1s cubic-bezier(0.16, 1, 0.3, 1) 0.3s forwards;
+    }
+
+    .cta-button::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: var(--red);
+      transform: translateX(-100%);
+      transition: transform 0.5s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    .cta-button:hover::before {
+      transform: translateX(0);
+    }
+
+    .cta-button:hover {
+      border-color: var(--red);
+      transform: translateY(-2px);
+    }
+
+    .cta-button span {
+      position: relative;
+      z-index: 1;
+    }
+
+    /* Impact Message */
+    .impact-message {
+      position: fixed;
+      inset: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      opacity: 0;
+      pointer-events: none;
+      z-index: 9999;
+      transition: all 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+      background: rgba(10, 10, 10, 0.95);
+    }
+
+    .impact-message.active {
+      opacity: 1;
+    }
+
+    .impact-message.blood-fade {
+      background: var(--red);
+      opacity: 1;
+    }
+
+    .impact-text {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: clamp(2.5rem, 8vw, 10rem);
+      line-height: 0.9;
+      text-align: center;
+      color: var(--red);
+      transition: opacity 0.5s;
+    }
+
+    .impact-message.blood-fade .impact-text {
+      opacity: 0;
+    }
+
+    /* Blood Effects */
+    .blood-drop {
+      position: fixed;
+      width: 3px;
+      height: 3px;
+      background: var(--red);
+      border-radius: 50%;
+      pointer-events: none;
+      animation: drop 1.5s ease-out forwards;
+      z-index: 999;
+    }
+
+    @keyframes drop {
+      0% {
+        transform: translate(0, 0) scale(1);
+        opacity: 1;
+      }
+      100% {
+        transform: translate(var(--tx), var(--ty)) scale(0);
+        opacity: 0;
+      }
+    }
+
+    .blood-splash {
+      position: fixed;
+      pointer-events: none;
+      z-index: 10000;
+      animation: splash 0.8s ease-out forwards;
+    }
+
+    @keyframes splash {
+      0% {
+        transform: scale(0) rotate(0deg);
+        opacity: 1;
+      }
+      100% {
+        transform: scale(2) rotate(180deg);
+        opacity: 0;
+      }
+    }
+
+    /* Cookie Consent Banner */
+    .cookie-consent {
+      position: fixed;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      background: rgba(10, 10, 10, 0.95);
+      backdrop-filter: blur(10px);
+      padding: 1rem 2rem;
+      border-top: 1px solid rgba(234, 234, 229, 0.1);
+      z-index: 10001;
+      transform: translateY(100%);
+      transition: transform 0.3s ease;
+    }
+
+    .cookie-consent.show {
+      transform: translateY(0);
+    }
+
+    .cookie-content {
+      max-width: 1200px;
+      margin: 0 auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 1rem;
+      flex-wrap: wrap;
+    }
+
+    .cookie-text {
+      font-size: 0.85rem;
+      opacity: 0.8;
+    }
+
+    .cookie-text a {
+      color: var(--red);
+      text-decoration: none;
+      font-weight: 700;
+    }
+
+    .cookie-text a:hover {
+      text-decoration: underline;
+    }
+
+    .cookie-buttons {
+      display: flex;
+      gap: 1rem;
+    }
+
+    .cookie-btn {
+      padding: 0.5rem 1.5rem;
+      border: 1px solid var(--light);
+      background: transparent;
+      color: var(--light);
+      font-size: 0.8rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      cursor: pointer;
+      transition: all 0.3s ease;
+    }
+
+    .cookie-btn.primary {
+      background: var(--red);
+      border-color: var(--red);
+    }
+
+    .cookie-btn:hover {
+      transform: translateY(-2px);
+      opacity: 0.8;
+    }
+
+    /* Responsive Design */
+    @media (max-width: 968px) {
+      .principles-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .principle {
+        aspect-ratio: auto;
+        min-height: 50vh;
+      }
+
+      .manifesto-body {
+        grid-template-columns: 1fr;
+        gap: 2rem;
+      }
+
+      .proof-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .cursor {
+        display: none;
+      }
+
+      h1 {
+        font-size: clamp(2.5rem, 10vw, 8rem);
+      }
+
+      .cta-button {
+        padding: 1.2rem 2.5rem;
+        font-size: 0.75rem;
+      }
+
+      .cookie-content {
+        flex-direction: column;
+        text-align: center;
+      }
+    }
+
+    @media (max-width: 480px) {
+      .hero {
+        padding: 0 1rem;
+      }
+
+      .section {
+        padding: 10vh 1rem;
+      }
+
+      .manifesto {
+        padding: 10vh 1rem;
+      }
+
+      .proof-section {
+        padding: 10vh 1rem;
+      }
+
+      .cta-zone {
+        padding: 10vh 1rem;
+      }
+
+      .principle {
+        padding: 2rem;
+      }
+
+      .proof-item {
+        padding: 2rem;
+      }
+
+      .cookie-buttons {
+        flex-direction: column;
+        width: 100%;
+      }
+
+      .cookie-btn {
+        width: 100%;
+      }
+    }
+
+    /* Accessibility */
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+      }
+    }
+
+    /* Focus styles for keyboard navigation */
+    .principle:focus,
+    .proof-item:focus,
+    .cta-button:focus,
+    .cookie-btn:focus {
+      outline: 2px solid var(--red);
+      outline-offset: 2px;
+    }
+
+    /* Loading animation */
+    .loading {
+      position: fixed;
+      inset: 0;
+      background: var(--void);
+      z-index: 10002;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: opacity 0.5s ease;
+    }
+
+    .loading.hide {
+      opacity: 0;
+      pointer-events: none;
+    }
+
+    .loading-text {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: 2rem;
+      color: var(--red);
+      animation: pulse 1.5s ease-in-out infinite;
+    }
+
+    @keyframes pulse {
+      0%, 100% { opacity: 0.3; }
+      50% { opacity: 1; }
+    }
+  </style>
+<script src="https://www.kimi.com/sdk-seed.js" defer=""></script><script src="https://statics.moonshot.cn/sdk/preview-widgets.min.js?v=1" async=""></script><style>:is([id*='google_ads_iframe'],[id*='taboola-'],.taboolaHeight,.taboola-placeholder,#top-ad,#credential_picker_container,#credentials-picker-container,#credential_picker_iframe,[id*='google-one-tap-iframe'],#google-one-tap-popup-container,.google-one-tap__module,.google-one-tap-modal-div,#amp_floatingAdDiv,#ez-content-blocker-container) {display:none!important;min-height:0!important;height:0!important;}</style>
+    <style>
+      .kimi-brand-container {
+        position: fixed;
+        bottom: 16px;
+        right: 16px;
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        z-index: 99999999;
+        transition: opacity 0.3s ease;
+      }
+
+      .kimi-brand-close-icon {
+        cursor: pointer;
+        border-radius: 50%;
+        width: 26px;
+        height: 26px;
+        background: rgba(69, 69, 69, 0.70);
+        display: none;
+        align-items: center;
+        justify-content: center;
+        border: 0.5px solid rgba(255, 255, 255, 0.15);
+      }
+
+      .kimi-brand-container:hover .kimi-brand-close-icon {
+        display: flex;
+      }
+
+      .kimi-brand-link {
+        background: #000;
+        color: white;
+        padding: 4px 6px 4px 4px;
+        border-radius: 16px;
+        font-family: Arial, sans-serif;
+        font-size: 12px;
+        line-height: 18px;
+        cursor: pointer;
+        display: flex;
+        align-items: center;
+        gap: 4px;
+        border: 0.5px solid rgba(255, 255, 255, 0.15);
+        text-decoration: none;
+      }
+
+      .kimi-brand-container:hover .kimi-brand-icon {
+        width: 16px;
+      }
+
+      .kimi-brand-icon {
+        width: 0;
+        overflow: hidden;
+        transition: width 0.3s ease;
+        pointer-events: none;
+      }
+
+      .kimi-brand-avatar {
+        width: 18px;
+        height: 18px;
+        border: 0.5px solid rgba(255, 255, 255, 0.15);
+        border-radius: 50%;
+      }
+    </style>
+  </head>
+<body>
+  <!-- Loading Screen -->
+  <div class="loading hide" id="loading">
+    <div class="loading-text">LOADING</div>
+  </div>
+
+  <!-- Skip to content link -->
+  <a href="#main" class="skip-link">Skip to main content</a>
+
+  <div class="grain"></div>
+  <div class="cursor" style="left: 16px; top: 430px;"></div>
+
+  <!-- Main Content -->
+  <main id="main">
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+      <div class="title-container">
+        <h1>
+          <span class="title-line">
+            <span class="word">THE</span>
+          </span>
+          <span class="title-line">
+            <span class="word">MOST</span>
+            <span class="word">BEAUTIFUL</span>
+          </span>
+          <span class="title-line">
+            <span class="word">MISTAKE</span>
+          </span>
+        </h1>
+        <p class="tagline">WHERE LOGIC DIES</p>
+      </div>
+      <div class="scroll-hint" onclick="scrollToSection('principles')" role="button" tabindex="0" aria-label="Scroll to content">↓ SCROLL</div>
+    </section>
+
+    <!-- Principles Section -->
+    <section class="section" id="principles">
+      <div class="principles-grid">
+        <div class="principle" tabindex="0" role="button" aria-label="Rebel principle: Conformity is death. Break the rules they built to contain you.">
+          <div class="principle-content">
+            <div class="principle-num">01</div>
+            <div class="principle-text">
+              <h3>REBEL</h3>
+              <p>Conformity is death. Break the rules they built to contain you. The extraordinary is born in defiance.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="principle" tabindex="0" role="button" aria-label="Trust principle: Your gut speaks truth your brain will never grasp.">
+          <div class="principle-content">
+            <div class="principle-num">02</div>
+            <div class="principle-text">
+              <h3>TRUST</h3>
+              <p>Your gut speaks truth your brain will never grasp. Stop calculating. Stop justifying. Just move.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="principle" tabindex="0" role="button" aria-label="Burn principle: Love without limits. Give everything. Let it consume you.">
+          <div class="principle-content">
+            <div class="principle-num">03</div>
+            <div class="principle-text">
+              <h3>BURN</h3>
+              <p>Love without limits. Give everything. Let it consume you. This is the only currency that matters.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Manifesto Section -->
+    <section class="manifesto" id="manifesto">
+      <div class="manifesto-inner">
+        <h2 class="manifesto-title animate">
+          <span>NO</span>
+          <span class="red-word">REGRETS</span>
+        </h2>
+        <div class="manifesto-body">
+          <div>
+            <p class="animate">They want you measured. Controlled. Predictable. They want you to calculate every risk, weigh every option, choose safety over soul.</p>
+
+            <p class="animate"><strong>Reject it all.</strong></p>
+
+            <p class="animate">The beautiful mistake is choosing chaos over comfort. It's burning bridges to light your way forward. It's loving so hard it transforms you.</p>
+          </div>
+          <div>
+            <p class="animate">It's trusting yourself when everyone says you're wrong.</p>
+
+            <p class="animate">You will fail. You will hurt. You will be called reckless, foolish, impossible.</p>
+
+            <p class="animate"><strong>Perfect.</strong></p>
+
+            <p class="animate">Because in that destruction lies the only truth worth living: you chose yourself. You chose the irrational path. And that makes all the difference.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Proof Section -->
+    <section class="proof-section" id="proof">
+      <div class="proof-header animate">
+        <div class="proof-label">// PROOF OF CONCEPT</div>
+        <h2 class="proof-title">THE WORK</h2>
+      </div>
+      <div class="proof-grid">
+        <div class="proof-item animate" tabindex="0" role="button" aria-label="BurningHouse: Agency foundation and strategy">
+          <div class="proof-content">
+            <div class="proof-meta">REF: 001 / AGENCY FOUNDATION</div>
+            <h3 class="proof-name">BURNINGHOUSE</h3>
+            <p class="proof-desc">Founded and developed the agency's artist-first ethos, brand identity, and long-term market positioning. Built from rebellion.</p>
+            <span class="proof-tag">STRATEGY / ETHOS</span>
+          </div>
+        </div>
+
+        <div class="proof-item animate" tabindex="0" role="button" aria-label="The Adult Li(F)e: Content development and narrative strategy">
+          <div class="proof-content">
+            <div class="proof-meta">REF: 002 / CONTENT DEVELOPMENT</div>
+            <h3 class="proof-name">THE ADULT LI(F)E</h3>
+            <p class="proof-desc">Original drama series and sonic narrative strategy. Raw, unfiltered storytelling meets calculated cultural impact.</p>
+            <span class="proof-tag">STRATEGY / NARRATIVE</span>
+          </div>
+        </div>
+
+        <div class="proof-item animate" tabindex="0" role="button" aria-label="Madre: Film score and music supervision">
+          <div class="proof-content">
+            <div class="proof-meta">REF: 003 / FILM SCORE</div>
+            <h3 class="proof-name">MADRE</h3>
+            <p class="proof-desc">Executive music sourcing and license clearance for feature film. Every note served the story, not the algorithm.</p>
+            <span class="proof-tag">SUPERVISION</span>
+          </div>
+        </div>
+
+        <div class="proof-item animate" tabindex="0" role="button" aria-label="Andrómeda by LHARA: Music launch and PR campaign">
+          <div class="proof-content">
+            <div class="proof-meta">REF: 004 / MUSIC LAUNCH</div>
+            <h3 class="proof-name">ANDRÓMEDA by LHARA</h3>
+            <p class="proof-desc">Full 360° PR and marketing campaign. Magazine covers, listening parties, cultural moment creation.</p>
+            <span class="proof-tag">PR / EVENTS</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-zone" id="cta">
+      <div class="cta-intro animate">
+        This isn't philosophy. <strong style="color: var(--red);">This is how I work.</strong> For a decade, I've transformed rebellion into strategy, chaos into cultural movements, and gut instinct into sonic identities that shift the zeitgeist.
+      </div>
+      <a href="https://www.viccoronado.com" class="cta-button animate" onclick="unleashChaos(event)" target="_blank" rel="noopener noreferrer" aria-label="Visit VIC's official website">
+        <span>EMBRACE THE CHAOS</span>
+      </a>
+    </section>
+  </main>
+
+  <!-- Impact Message -->
+  <div class="impact-message" id="impactMessage" role="alert" aria-live="assertive">
+    <div class="impact-text">
+      BEAUTIFUL<br>DESTRUCTION<br>INITIATED
+    </div>
+  </div>
+
+  <!-- Cookie Consent Banner -->
+  <div class="cookie-consent show" id="cookieConsent" role="banner" aria-label="Cookie consent">
+    <div class="cookie-content">
+      <div class="cookie-text">
+        <p>This website uses minimal cookies to enhance your experience. By continuing, you agree to our <a href="/privacy-policy" target="_blank" rel="noopener">Privacy Policy</a>.</p>
+      </div>
+      <div class="cookie-buttons">
+        <button class="cookie-btn" onclick="rejectCookies()" aria-label="Reject cookies">Reject</button>
+        <button class="cookie-btn primary" onclick="acceptCookies()" aria-label="Accept cookies">Accept</button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    // Loading screen
+    window.addEventListener('load', () => {
+      const loading = document.getElementById('loading');
+      loading.classList.add('hide');
+      
+      // Check for cookie consent
+      if (!localStorage.getItem('cookieConsent')) {
+        setTimeout(() => {
+          document.getElementById('cookieConsent').classList.add('show');
+        }, 2000);
+      }
+    });
+
+    // Cookie consent functions
+    function acceptCookies() {
+      localStorage.setItem('cookieConsent', 'accepted');
+      document.getElementById('cookieConsent').classList.remove('show');
+      // Here you would initialize analytics
+      initializeAnalytics();
+    }
+
+    function rejectCookies() {
+      localStorage.setItem('cookieConsent', 'rejected');
+      document.getElementById('cookieConsent').classList.remove('show');
+    }
+
+    // Analytics placeholder
+    function initializeAnalytics() {
+      // Initialize Google Analytics or other tracking
+      console.log('Analytics initialized');
+    }
+
+    // Custom cursor
+    const cursor = document.querySelector('.cursor');
+    let mouseX = 0, mouseY = 0;
+
+    document.addEventListener('mousemove', (e) => {
+      mouseX = e.clientX;
+      mouseY = e.clientY;
+      cursor.style.left = mouseX + 'px';
+      cursor.style.top = mouseY + 'px';
+    });
+
+    // Cursor hover effects
+    const hoverElements = document.querySelectorAll('.principle, .proof-item, .cta-button, .cookie-btn');
+    hoverElements.forEach(el => {
+      el.addEventListener('mouseenter', () => cursor.classList.add('hover'));
+      el.addEventListener('mouseleave', () => cursor.classList.remove('hover'));
+    });
+
+    // Smooth scroll to section
+    function scrollToSection(sectionId) {
+      const section = document.getElementById(sectionId);
+      section.scrollIntoView({ behavior: 'smooth' });
+    }
+
+    // Scroll-triggered animations
+    const observerOptions = {
+      threshold: 0.1,
+      rootMargin: '0px 0px -50px 0px'
+    };
+
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          if (entry.target.classList.contains('manifesto-title')) {
+            entry.target.classList.add('animate');
+            
+            // Animate manifesto paragraphs with stagger
+            const paragraphs = entry.target.parentElement.querySelectorAll('.manifesto-body p');
+            paragraphs.forEach((p, index) => {
+              setTimeout(() => {
+                p.classList.add('animate');
+              }, index * 200);
+            });
+          } else if (entry.target.classList.contains('proof-header')) {
+            entry.target.classList.add('animate');
+          } else if (entry.target.classList.contains('proof-item')) {
+            entry.target.classList.add('animate');
+          } else if (entry.target.classList.contains('cta-intro')) {
+            entry.target.classList.add('animate');
+            
+            // Animate CTA button after intro
+            setTimeout(() => {
+              const ctaButton = document.querySelector('.cta-button');
+              ctaButton.classList.add('animate');
+            }, 500);
+          }
+        }
+      });
+    }, observerOptions);
+
+    // Observe elements for animation
+    document.addEventListener('DOMContentLoaded', () => {
+      const manifestoTitle = document.querySelector('.manifesto-title');
+      const proofHeader = document.querySelector('.proof-header');
+      const proofItems = document.querySelectorAll('.proof-item');
+      const ctaIntro = document.querySelector('.cta-intro');
+
+      if (manifestoTitle) observer.observe(manifestoTitle);
+      if (proofHeader) observer.observe(proofHeader);
+      proofItems.forEach(item => observer.observe(item));
+      if (ctaIntro) observer.observe(ctaIntro);
+    });
+
+    // Blood effects
+    let bloodEnabled = true;
+    let bloodCooldown = false;
+
+    function createBlood(x, y, isChaos = false) {
+      if (!bloodEnabled || bloodCooldown) return;
+      
+      const drop = document.createElement('div');
+      drop.className = 'blood-drop';
+      drop.style.left = x + 'px';
+      drop.style.top = y + 'px';
+      
+      const tx = (Math.random() - 0.5) * (isChaos ? 300 : 200);
+      const ty = Math.random() * (isChaos ? 400 : 300) + 100;
+      
+      drop.style.setProperty('--tx', tx + 'px');
+      drop.style.setProperty('--ty', ty + 'px');
+      
+      document.body.appendChild(drop);
+      
+      setTimeout(() => {
+        if (drop.parentNode) drop.remove();
+      }, 1500);
+
+      // Prevent blood spam
+      if (!isChaos) {
+        bloodCooldown = true;
+        setTimeout(() => {
+          bloodCooldown = false;
+        }, 100);
+      }
+    }
+
+    // Mouse move blood drops (reduced frequency)
+    document.addEventListener('mousemove', (e) => {
+      if (Math.random() > 0.98) {
+        createBlood(e.clientX, e.clientY);
+      }
+    });
+
+    // Scroll blood drops (reduced frequency)
+    let ticking = false;
+    document.addEventListener('scroll', () => {
+      if (!ticking) {
+        window.requestAnimationFrame(() => {
+          if (Math.random() > 0.97) {
+            const x = Math.random() * window.innerWidth;
+            const y = window.scrollY + Math.random() * window.innerHeight;
+            createBlood(x, y);
+          }
+          ticking = false;
+        });
+        ticking = true;
+      }
+    });
+
+    // Chaos unleashed function
+    function unleashChaos(e) {
+      e.preventDefault();
+      const link = e.currentTarget.href;
+      const message = document.getElementById('impactMessage');
+      
+      // Disable normal blood during chaos
+      bloodEnabled = false;
+      
+      // Show impact message
+      message.classList.add('active');
+      
+      // Create blood explosion
+      for (let i = 0; i < 80; i++) {
+        setTimeout(() => {
+          const x = Math.random() * window.innerWidth;
+          const y = Math.random() * window.innerHeight;
+          createBlood(x, y, true);
+        }, i * 15);
+      }
+      
+      // Create splash effect
+      setTimeout(() => {
+        message.classList.add('blood-fade');
+        const splashShapes = ['●', '◆', '■', '▲', '▼'];
+        
+        for (let i = 0; i < 25; i++) {
+          setTimeout(() => {
+            const splash = document.createElement('div');
+            splash.className = 'blood-splash';
+            splash.textContent = splashShapes[Math.floor(Math.random() * splashShapes.length)];
+            splash.style.left = Math.random() * window.innerWidth + 'px';
+            splash.style.top = Math.random() * window.innerHeight + 'px';
+            splash.style.fontSize = (Math.random() * 80 + 40) + 'px';
+            splash.style.color = Math.random() > 0.5 ? '#8B0000' : '#5C0000';
+            document.body.appendChild(splash);
+            
+            setTimeout(() => {
+              if (splash.parentNode) splash.remove();
+            }, 800);
+          }, i * 40);
+        }
+      }, 1200);
+      
+      // Navigate after animation
+      setTimeout(() => {
+        window.open(link, '_blank');
+        
+        // Reset
+        setTimeout(() => {
+          message.classList.remove('active', 'blood-fade');
+          bloodEnabled = true;
+        }, 500);
+      }, 2500);
+    }
+
+    // Keyboard navigation
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Enter' || e.key === ' ') {
+        const focused = document.activeElement;
+        if (focused.classList.contains('principle') || focused.classList.contains('proof-item')) {
+          focused.style.transform = 'scale(0.95)';
+          setTimeout(() => {
+            focused.style.transform = '';
+          }, 150);
+        }
+      }
+    });
+
+    // Performance optimization: Reduce animations on low-end devices
+    if (navigator.hardwareConcurrency && navigator.hardwareConcurrency <= 2) {
+      document.documentElement.style.setProperty('--animation-duration', '0.3s');
+    }
+
+    // Smooth scroll polyfill for older browsers
+    if (!('scrollBehavior' in document.documentElement.style)) {
+      const smoothScrollPolyfill = document.createElement('script');
+      smoothScrollPolyfill.src = 'https://cdn.jsdelivr.net/gh/iamdustan/smoothscroll@master/src/smoothscroll.js';
+      document.head.appendChild(smoothScrollPolyfill);
+    }
+  </script>
+
+
+  
+    </body>
+<!-- Loading Screen -->
+<div class="loading hide" id="loading">
+    <div class="loading-text">LOADING</div>
+  </div>
+<!-- Skip to content link -->
+<a href="#main" class="skip-link">Skip to main content</a>
+<div class="grain"></div>
+<div class="cursor" style="left: 16px; top: 430px;"></div>
+<!-- Main Content -->
+<main id="main">
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+      <div class="title-container">
+        <h1>
+          <span class="title-line">
+            <span class="word">THE</span>
+          </span>
+          <span class="title-line">
+            <span class="word">MOST</span>
+            <span class="word">BEAUTIFUL</span>
+          </span>
+          <span class="title-line">
+            <span class="word">MISTAKE</span>
+          </span>
+        </h1>
+        <p class="tagline">WHERE LOGIC DIES</p>
+      </div>
+      <div class="scroll-hint" onclick="scrollToSection('principles')" role="button" tabindex="0" aria-label="Scroll to content">↓ SCROLL</div>
+    </section>
+
+    <!-- Principles Section -->
+    <section class="section" id="principles">
+      <div class="principles-grid">
+        <div class="principle" tabindex="0" role="button" aria-label="Rebel principle: Conformity is death. Break the rules they built to contain you.">
+          <div class="principle-content">
+            <div class="principle-num">01</div>
+            <div class="principle-text">
+              <h3>REBEL</h3>
+              <p>Conformity is death. Break the rules they built to contain you. The extraordinary is born in defiance.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="principle" tabindex="0" role="button" aria-label="Trust principle: Your gut speaks truth your brain will never grasp.">
+          <div class="principle-content">
+            <div class="principle-num">02</div>
+            <div class="principle-text">
+              <h3>TRUST</h3>
+              <p>Your gut speaks truth your brain will never grasp. Stop calculating. Stop justifying. Just move.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="principle" tabindex="0" role="button" aria-label="Burn principle: Love without limits. Give everything. Let it consume you.">
+          <div class="principle-content">
+            <div class="principle-num">03</div>
+            <div class="principle-text">
+              <h3>BURN</h3>
+              <p>Love without limits. Give everything. Let it consume you. This is the only currency that matters.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Manifesto Section -->
+    <section class="manifesto" id="manifesto">
+      <div class="manifesto-inner">
+        <h2 class="manifesto-title animate">
+          <span>NO</span>
+          <span class="red-word">REGRETS</span>
+        </h2>
+        <div class="manifesto-body">
+          <div>
+            <p class="animate">They want you measured. Controlled. Predictable. They want you to calculate every risk, weigh every option, choose safety over soul.</p>
+
+            <p class="animate"><strong>Reject it all.</strong></p>
+
+            <p class="animate">The beautiful mistake is choosing chaos over comfort. It's burning bridges to light your way forward. It's loving so hard it transforms you.</p>
+          </div>
+          <div>
+            <p class="animate">It's trusting yourself when everyone says you're wrong.</p>
+
+            <p class="animate">You will fail. You will hurt. You will be called reckless, foolish, impossible.</p>
+
+            <p class="animate"><strong>Perfect.</strong></p>
+
+            <p class="animate">Because in that destruction lies the only truth worth living: you chose yourself. You chose the irrational path. And that makes all the difference.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Proof Section -->
+    <section class="proof-section" id="proof">
+      <div class="proof-header animate">
+        <div class="proof-label">// PROOF OF CONCEPT</div>
+        <h2 class="proof-title">THE WORK</h2>
+      </div>
+      <div class="proof-grid">
+        <div class="proof-item animate" tabindex="0" role="button" aria-label="BurningHouse: Agency foundation and strategy">
+          <div class="proof-content">
+            <div class="proof-meta">REF: 001 / AGENCY FOUNDATION</div>
+            <h3 class="proof-name">BURNINGHOUSE</h3>
+            <p class="proof-desc">Founded and developed the agency's artist-first ethos, brand identity, and long-term market positioning. Built from rebellion.</p>
+            <span class="proof-tag">STRATEGY / ETHOS</span>
+          </div>
+        </div>
+
+        <div class="proof-item animate" tabindex="0" role="button" aria-label="The Adult Li(F)e: Content development and narrative strategy">
+          <div class="proof-content">
+            <div class="proof-meta">REF: 002 / CONTENT DEVELOPMENT</div>
+            <h3 class="proof-name">THE ADULT LI(F)E</h3>
+            <p class="proof-desc">Original drama series and sonic narrative strategy. Raw, unfiltered storytelling meets calculated cultural impact.</p>
+            <span class="proof-tag">STRATEGY / NARRATIVE</span>
+          </div>
+        </div>
+
+        <div class="proof-item animate" tabindex="0" role="button" aria-label="Madre: Film score and music supervision">
+          <div class="proof-content">
+            <div class="proof-meta">REF: 003 / FILM SCORE</div>
+            <h3 class="proof-name">MADRE</h3>
+            <p class="proof-desc">Executive music sourcing and license clearance for feature film. Every note served the story, not the algorithm.</p>
+            <span class="proof-tag">SUPERVISION</span>
+          </div>
+        </div>
+
+        <div class="proof-item animate" tabindex="0" role="button" aria-label="Andrómeda by LHARA: Music launch and PR campaign">
+          <div class="proof-content">
+            <div class="proof-meta">REF: 004 / MUSIC LAUNCH</div>
+            <h3 class="proof-name">ANDRÓMEDA by LHARA</h3>
+            <p class="proof-desc">Full 360° PR and marketing campaign. Magazine covers, listening parties, cultural moment creation.</p>
+            <span class="proof-tag">PR / EVENTS</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-zone" id="cta">
+      <div class="cta-intro animate">
+        This isn't philosophy. <strong style="color: var(--red);">This is how I work.</strong> For a decade, I've transformed rebellion into strategy, chaos into cultural movements, and gut instinct into sonic identities that shift the zeitgeist.
+      </div>
+      <a href="https://www.viccoronado.com" class="cta-button animate" onclick="unleashChaos(event)" target="_blank" rel="noopener noreferrer" aria-label="Visit VIC's official website">
+        <span>EMBRACE THE CHAOS</span>
+      </a>
+    </section>
+  </main>
+<!-- Hero Section -->
+<section class="hero" id="hero">
+      <div class="title-container">
+        <h1>
+          <span class="title-line">
+            <span class="word">THE</span>
+          </span>
+          <span class="title-line">
+            <span class="word">MOST</span>
+            <span class="word">BEAUTIFUL</span>
+          </span>
+          <span class="title-line">
+            <span class="word">MISTAKE</span>
+          </span>
+        </h1>
+        <p class="tagline">WHERE LOGIC DIES</p>
+      </div>
+      <div class="scroll-hint" onclick="scrollToSection('principles')" role="button" tabindex="0" aria-label="Scroll to content">↓ SCROLL</div>
+    </section>
+<!-- Principles Section -->
+<section class="section" id="principles">
+      <div class="principles-grid">
+        <div class="principle" tabindex="0" role="button" aria-label="Rebel principle: Conformity is death. Break the rules they built to contain you.">
+          <div class="principle-content">
+            <div class="principle-num">01</div>
+            <div class="principle-text">
+              <h3>REBEL</h3>
+              <p>Conformity is death. Break the rules they built to contain you. The extraordinary is born in defiance.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="principle" tabindex="0" role="button" aria-label="Trust principle: Your gut speaks truth your brain will never grasp.">
+          <div class="principle-content">
+            <div class="principle-num">02</div>
+            <div class="principle-text">
+              <h3>TRUST</h3>
+              <p>Your gut speaks truth your brain will never grasp. Stop calculating. Stop justifying. Just move.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="principle" tabindex="0" role="button" aria-label="Burn principle: Love without limits. Give everything. Let it consume you.">
+          <div class="principle-content">
+            <div class="principle-num">03</div>
+            <div class="principle-text">
+              <h3>BURN</h3>
+              <p>Love without limits. Give everything. Let it consume you. This is the only currency that matters.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+<!-- Manifesto Section -->
+<section class="manifesto" id="manifesto">
+      <div class="manifesto-inner">
+        <h2 class="manifesto-title animate">
+          <span>NO</span>
+          <span class="red-word">REGRETS</span>
+        </h2>
+        <div class="manifesto-body">
+          <div>
+            <p class="animate">They want you measured. Controlled. Predictable. They want you to calculate every risk, weigh every option, choose safety over soul.</p>
+
+            <p class="animate"><strong>Reject it all.</strong></p>
+
+            <p class="animate">The beautiful mistake is choosing chaos over comfort. It's burning bridges to light your way forward. It's loving so hard it transforms you.</p>
+          </div>
+          <div>
+            <p class="animate">It's trusting yourself when everyone says you're wrong.</p>
+
+            <p class="animate">You will fail. You will hurt. You will be called reckless, foolish, impossible.</p>
+
+            <p class="animate"><strong>Perfect.</strong></p>
+
+            <p class="animate">Because in that destruction lies the only truth worth living: you chose yourself. You chose the irrational path. And that makes all the difference.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+<!-- Proof Section -->
+<section class="proof-section" id="proof">
+      <div class="proof-header animate">
+        <div class="proof-label">// PROOF OF CONCEPT</div>
+        <h2 class="proof-title">THE WORK</h2>
+      </div>
+      <div class="proof-grid">
+        <div class="proof-item animate" tabindex="0" role="button" aria-label="BurningHouse: Agency foundation and strategy">
+          <div class="proof-content">
+            <div class="proof-meta">REF: 001 / AGENCY FOUNDATION</div>
+            <h3 class="proof-name">BURNINGHOUSE</h3>
+            <p class="proof-desc">Founded and developed the agency's artist-first ethos, brand identity, and long-term market positioning. Built from rebellion.</p>
+            <span class="proof-tag">STRATEGY / ETHOS</span>
+          </div>
+        </div>
+
+        <div class="proof-item animate" tabindex="0" role="button" aria-label="The Adult Li(F)e: Content development and narrative strategy">
+          <div class="proof-content">
+            <div class="proof-meta">REF: 002 / CONTENT DEVELOPMENT</div>
+            <h3 class="proof-name">THE ADULT LI(F)E</h3>
+            <p class="proof-desc">Original drama series and sonic narrative strategy. Raw, unfiltered storytelling meets calculated cultural impact.</p>
+            <span class="proof-tag">STRATEGY / NARRATIVE</span>
+          </div>
+        </div>
+
+        <div class="proof-item animate" tabindex="0" role="button" aria-label="Madre: Film score and music supervision">
+          <div class="proof-content">
+            <div class="proof-meta">REF: 003 / FILM SCORE</div>
+            <h3 class="proof-name">MADRE</h3>
+            <p class="proof-desc">Executive music sourcing and license clearance for feature film. Every note served the story, not the algorithm.</p>
+            <span class="proof-tag">SUPERVISION</span>
+          </div>
+        </div>
+
+        <div class="proof-item animate" tabindex="0" role="button" aria-label="Andrómeda by LHARA: Music launch and PR campaign">
+          <div class="proof-content">
+            <div class="proof-meta">REF: 004 / MUSIC LAUNCH</div>
+            <h3 class="proof-name">ANDRÓMEDA by LHARA</h3>
+            <p class="proof-desc">Full 360° PR and marketing campaign. Magazine covers, listening parties, cultural moment creation.</p>
+            <span class="proof-tag">PR / EVENTS</span>
+          </div>
+        </div>
+      </div>
+    </section>
+<!-- CTA Section -->
+<section class="cta-zone" id="cta">
+      <div class="cta-intro animate">
+        This isn't philosophy. <strong style="color: var(--red);">This is how I work.</strong> For a decade, I've transformed rebellion into strategy, chaos into cultural movements, and gut instinct into sonic identities that shift the zeitgeist.
+      </div>
+      <a href="https://www.viccoronado.com" class="cta-button animate" onclick="unleashChaos(event)" target="_blank" rel="noopener noreferrer" aria-label="Visit VIC's official website">
+        <span>EMBRACE THE CHAOS</span>
+      </a>
+    </section>
+<main id="main">
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+      <div class="title-container">
+        <h1>
+          <span class="title-line">
+            <span class="word">THE</span>
+          </span>
+          <span class="title-line">
+            <span class="word">MOST</span>
+            <span class="word">BEAUTIFUL</span>
+          </span>
+          <span class="title-line">
+            <span class="word">MISTAKE</span>
+          </span>
+        </h1>
+        <p class="tagline">WHERE LOGIC DIES</p>
+      </div>
+      <div class="scroll-hint" onclick="scrollToSection('principles')" role="button" tabindex="0" aria-label="Scroll to content">↓ SCROLL</div>
+    </section>
+
+    <!-- Principles Section -->
+    <section class="section" id="principles">
+      <div class="principles-grid">
+        <div class="principle" tabindex="0" role="button" aria-label="Rebel principle: Conformity is death. Break the rules they built to contain you.">
+          <div class="principle-content">
+            <div class="principle-num">01</div>
+            <div class="principle-text">
+              <h3>REBEL</h3>
+              <p>Conformity is death. Break the rules they built to contain you. The extraordinary is born in defiance.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="principle" tabindex="0" role="button" aria-label="Trust principle: Your gut speaks truth your brain will never grasp.">
+          <div class="principle-content">
+            <div class="principle-num">02</div>
+            <div class="principle-text">
+              <h3>TRUST</h3>
+              <p>Your gut speaks truth your brain will never grasp. Stop calculating. Stop justifying. Just move.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="principle" tabindex="0" role="button" aria-label="Burn principle: Love without limits. Give everything. Let it consume you.">
+          <div class="principle-content">
+            <div class="principle-num">03</div>
+            <div class="principle-text">
+              <h3>BURN</h3>
+              <p>Love without limits. Give everything. Let it consume you. This is the only currency that matters.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Manifesto Section -->
+    <section class="manifesto" id="manifesto">
+      <div class="manifesto-inner">
+        <h2 class="manifesto-title animate">
+          <span>NO</span>
+          <span class="red-word">REGRETS</span>
+        </h2>
+        <div class="manifesto-body">
+          <div>
+            <p class="animate">They want you measured. Controlled. Predictable. They want you to calculate every risk, weigh every option, choose safety over soul.</p>
+
+            <p class="animate"><strong>Reject it all.</strong></p>
+
+            <p class="animate">The beautiful mistake is choosing chaos over comfort. It's burning bridges to light your way forward. It's loving so hard it transforms you.</p>
+          </div>
+          <div>
+            <p class="animate">It's trusting yourself when everyone says you're wrong.</p>
+
+            <p class="animate">You will fail. You will hurt. You will be called reckless, foolish, impossible.</p>
+
+            <p class="animate"><strong>Perfect.</strong></p>
+
+            <p class="animate">Because in that destruction lies the only truth worth living: you chose yourself. You chose the irrational path. And that makes all the difference.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Proof Section -->
+    <section class="proof-section" id="proof">
+      <div class="proof-header animate">
+        <div class="proof-label">// PROOF OF CONCEPT</div>
+        <h2 class="proof-title">THE WORK</h2>
+      </div>
+      <div class="proof-grid">
+        <div class="proof-item animate" tabindex="0" role="button" aria-label="BurningHouse: Agency foundation and strategy">
+          <div class="proof-content">
+            <div class="proof-meta">REF: 001 / AGENCY FOUNDATION</div>
+            <h3 class="proof-name">BURNINGHOUSE</h3>
+            <p class="proof-desc">Founded and developed the agency's artist-first ethos, brand identity, and long-term market positioning. Built from rebellion.</p>
+            <span class="proof-tag">STRATEGY / ETHOS</span>
+          </div>
+        </div>
+
+        <div class="proof-item animate" tabindex="0" role="button" aria-label="The Adult Li(F)e: Content development and narrative strategy">
+          <div class="proof-content">
+            <div class="proof-meta">REF: 002 / CONTENT DEVELOPMENT</div>
+            <h3 class="proof-name">THE ADULT LI(F)E</h3>
+            <p class="proof-desc">Original drama series and sonic narrative strategy. Raw, unfiltered storytelling meets calculated cultural impact.</p>
+            <span class="proof-tag">STRATEGY / NARRATIVE</span>
+          </div>
+        </div>
+
+        <div class="proof-item animate" tabindex="0" role="button" aria-label="Madre: Film score and music supervision">
+          <div class="proof-content">
+            <div class="proof-meta">REF: 003 / FILM SCORE</div>
+            <h3 class="proof-name">MADRE</h3>
+            <p class="proof-desc">Executive music sourcing and license clearance for feature film. Every note served the story, not the algorithm.</p>
+            <span class="proof-tag">SUPERVISION</span>
+          </div>
+        </div>
+
+        <div class="proof-item animate" tabindex="0" role="button" aria-label="Andrómeda by LHARA: Music launch and PR campaign">
+          <div class="proof-content">
+            <div class="proof-meta">REF: 004 / MUSIC LAUNCH</div>
+            <h3 class="proof-name">ANDRÓMEDA by LHARA</h3>
+            <p class="proof-desc">Full 360° PR and marketing campaign. Magazine covers, listening parties, cultural moment creation.</p>
+            <span class="proof-tag">PR / EVENTS</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-zone" id="cta">
+      <div class="cta-intro animate">
+        This isn't philosophy. <strong style="color: var(--red);">This is how I work.</strong> For a decade, I've transformed rebellion into strategy, chaos into cultural movements, and gut instinct into sonic identities that shift the zeitgeist.
+      </div>
+      <a href="https://www.viccoronado.com" class="cta-button animate" onclick="unleashChaos(event)" target="_blank" rel="noopener noreferrer" aria-label="Visit VIC's official website">
+        <span>EMBRACE THE CHAOS</span>
+      </a>
+    </section>
+  </main>
+<!-- Impact Message -->
+<div class="impact-message" id="impactMessage" role="alert" aria-live="assertive">
+    <div class="impact-text">
+      BEAUTIFUL<br>DESTRUCTION<br>INITIATED
+    </div>
+  </div>
+<!-- Cookie Consent Banner -->
+<div class="cookie-consent show" id="cookieConsent" role="banner" aria-label="Cookie consent">
+    <div class="cookie-content">
+      <div class="cookie-text">
+        <p>This website uses minimal cookies to enhance your experience. By continuing, you agree to our <a href="/privacy-policy" target="_blank" rel="noopener">Privacy Policy</a>.</p>
+      </div>
+      <div class="cookie-buttons">
+        <button class="cookie-btn" onclick="rejectCookies()" aria-label="Reject cookies">Reject</button>
+        <button class="cookie-btn primary" onclick="acceptCookies()" aria-label="Accept cookies">Accept</button>
+      </div>
+    </div>
+  </div>
+<script>
+    // Loading screen
+    window.addEventListener('load', () => {
+      const loading = document.getElementById('loading');
+      loading.classList.add('hide');
+      
+      // Check for cookie consent
+      if (!localStorage.getItem('cookieConsent')) {
+        setTimeout(() => {
+          document.getElementById('cookieConsent').classList.add('show');
+        }, 2000);
+      }
+    });
+
+    // Cookie consent functions
+    function acceptCookies() {
+      localStorage.setItem('cookieConsent', 'accepted');
+      document.getElementById('cookieConsent').classList.remove('show');
+      // Here you would initialize analytics
+      initializeAnalytics();
+    }
+
+    function rejectCookies() {
+      localStorage.setItem('cookieConsent', 'rejected');
+      document.getElementById('cookieConsent').classList.remove('show');
+    }
+
+    // Analytics placeholder
+    function initializeAnalytics() {
+      // Initialize Google Analytics or other tracking
+      console.log('Analytics initialized');
+    }
+
+    // Custom cursor
+    const cursor = document.querySelector('.cursor');
+    let mouseX = 0, mouseY = 0;
+
+    document.addEventListener('mousemove', (e) => {
+      mouseX = e.clientX;
+      mouseY = e.clientY;
+      cursor.style.left = mouseX + 'px';
+      cursor.style.top = mouseY + 'px';
+    });
+
+    // Cursor hover effects
+    const hoverElements = document.querySelectorAll('.principle, .proof-item, .cta-button, .cookie-btn');
+    hoverElements.forEach(el => {
+      el.addEventListener('mouseenter', () => cursor.classList.add('hover'));
+      el.addEventListener('mouseleave', () => cursor.classList.remove('hover'));
+    });
+
+    // Smooth scroll to section
+    function scrollToSection(sectionId) {
+      const section = document.getElementById(sectionId);
+      section.scrollIntoView({ behavior: 'smooth' });
+    }
+
+    // Scroll-triggered animations
+    const observerOptions = {
+      threshold: 0.1,
+      rootMargin: '0px 0px -50px 0px'
+    };
+
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          if (entry.target.classList.contains('manifesto-title')) {
+            entry.target.classList.add('animate');
+            
+            // Animate manifesto paragraphs with stagger
+            const paragraphs = entry.target.parentElement.querySelectorAll('.manifesto-body p');
+            paragraphs.forEach((p, index) => {
+              setTimeout(() => {
+                p.classList.add('animate');
+              }, index * 200);
+            });
+          } else if (entry.target.classList.contains('proof-header')) {
+            entry.target.classList.add('animate');
+          } else if (entry.target.classList.contains('proof-item')) {
+            entry.target.classList.add('animate');
+          } else if (entry.target.classList.contains('cta-intro')) {
+            entry.target.classList.add('animate');
+            
+            // Animate CTA button after intro
+            setTimeout(() => {
+              const ctaButton = document.querySelector('.cta-button');
+              ctaButton.classList.add('animate');
+            }, 500);
+          }
+        }
+      });
+    }, observerOptions);
+
+    // Observe elements for animation
+    document.addEventListener('DOMContentLoaded', () => {
+      const manifestoTitle = document.querySelector('.manifesto-title');
+      const proofHeader = document.querySelector('.proof-header');
+      const proofItems = document.querySelectorAll('.proof-item');
+      const ctaIntro = document.querySelector('.cta-intro');
+
+      if (manifestoTitle) observer.observe(manifestoTitle);
+      if (proofHeader) observer.observe(proofHeader);
+      proofItems.forEach(item => observer.observe(item));
+      if (ctaIntro) observer.observe(ctaIntro);
+    });
+
+    // Blood effects
+    let bloodEnabled = true;
+    let bloodCooldown = false;
+
+    function createBlood(x, y, isChaos = false) {
+      if (!bloodEnabled || bloodCooldown) return;
+      
+      const drop = document.createElement('div');
+      drop.className = 'blood-drop';
+      drop.style.left = x + 'px';
+      drop.style.top = y + 'px';
+      
+      const tx = (Math.random() - 0.5) * (isChaos ? 300 : 200);
+      const ty = Math.random() * (isChaos ? 400 : 300) + 100;
+      
+      drop.style.setProperty('--tx', tx + 'px');
+      drop.style.setProperty('--ty', ty + 'px');
+      
+      document.body.appendChild(drop);
+      
+      setTimeout(() => {
+        if (drop.parentNode) drop.remove();
+      }, 1500);
+
+      // Prevent blood spam
+      if (!isChaos) {
+        bloodCooldown = true;
+        setTimeout(() => {
+          bloodCooldown = false;
+        }, 100);
+      }
+    }
+
+    // Mouse move blood drops (reduced frequency)
+    document.addEventListener('mousemove', (e) => {
+      if (Math.random() > 0.98) {
+        createBlood(e.clientX, e.clientY);
+      }
+    });
+
+    // Scroll blood drops (reduced frequency)
+    let ticking = false;
+    document.addEventListener('scroll', () => {
+      if (!ticking) {
+        window.requestAnimationFrame(() => {
+          if (Math.random() > 0.97) {
+            const x = Math.random() * window.innerWidth;
+            const y = window.scrollY + Math.random() * window.innerHeight;
+            createBlood(x, y);
+          }
+          ticking = false;
+        });
+        ticking = true;
+      }
+    });
+
+    // Chaos unleashed function
+    function unleashChaos(e) {
+      e.preventDefault();
+      const link = e.currentTarget.href;
+      const message = document.getElementById('impactMessage');
+      
+      // Disable normal blood during chaos
+      bloodEnabled = false;
+      
+      // Show impact message
+      message.classList.add('active');
+      
+      // Create blood explosion
+      for (let i = 0; i < 80; i++) {
+        setTimeout(() => {
+          const x = Math.random() * window.innerWidth;
+          const y = Math.random() * window.innerHeight;
+          createBlood(x, y, true);
+        }, i * 15);
+      }
+      
+      // Create splash effect
+      setTimeout(() => {
+        message.classList.add('blood-fade');
+        const splashShapes = ['●', '◆', '■', '▲', '▼'];
+        
+        for (let i = 0; i < 25; i++) {
+          setTimeout(() => {
+            const splash = document.createElement('div');
+            splash.className = 'blood-splash';
+            splash.textContent = splashShapes[Math.floor(Math.random() * splashShapes.length)];
+            splash.style.left = Math.random() * window.innerWidth + 'px';
+            splash.style.top = Math.random() * window.innerHeight + 'px';
+            splash.style.fontSize = (Math.random() * 80 + 40) + 'px';
+            splash.style.color = Math.random() > 0.5 ? '#8B0000' : '#5C0000';
+            document.body.appendChild(splash);
+            
+            setTimeout(() => {
+              if (splash.parentNode) splash.remove();
+            }, 800);
+          }, i * 40);
+        }
+      }, 1200);
+      
+      // Navigate after animation
+      setTimeout(() => {
+        window.open(link, '_blank');
+        
+        // Reset
+        setTimeout(() => {
+          message.classList.remove('active', 'blood-fade');
+          bloodEnabled = true;
+        }, 500);
+      }, 2500);
+    }
+
+    // Keyboard navigation
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Enter' || e.key === ' ') {
+        const focused = document.activeElement;
+        if (focused.classList.contains('principle') || focused.classList.contains('proof-item')) {
+          focused.style.transform = 'scale(0.95)';
+          setTimeout(() => {
+            focused.style.transform = '';
+          }, 150);
+        }
+      }
+    });
+
+    // Performance optimization: Reduce animations on low-end devices
+    if (navigator.hardwareConcurrency && navigator.hardwareConcurrency <= 2) {
+      document.documentElement.style.setProperty('--animation-duration', '0.3s');
+    }
+
+    // Smooth scroll polyfill for older browsers
+    if (!('scrollBehavior' in document.documentElement.style)) {
+      const smoothScrollPolyfill = document.createElement('script');
+      smoothScrollPolyfill.src = 'https://cdn.jsdelivr.net/gh/iamdustan/smoothscroll@master/src/smoothscroll.js';
+      document.head.appendChild(smoothScrollPolyfill);
+    }
+  </script>
+<body>
+  <!-- Loading Screen -->
+  <div class="loading hide" id="loading">
+    <div class="loading-text">LOADING</div>
+  </div>
+
+  <!-- Skip to content link -->
+  <a href="#main" class="skip-link">Skip to main content</a>
+
+  <div class="grain"></div>
+  <div class="cursor" style="left: 16px; top: 430px;"></div>
+
+  <!-- Main Content -->
+  <main id="main">
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+      <div class="title-container">
+        <h1>
+          <span class="title-line">
+            <span class="word">THE</span>
+          </span>
+          <span class="title-line">
+            <span class="word">MOST</span>
+            <span class="word">BEAUTIFUL</span>
+          </span>
+          <span class="title-line">
+            <span class="word">MISTAKE</span>
+          </span>
+        </h1>
+        <p class="tagline">WHERE LOGIC DIES</p>
+      </div>
+      <div class="scroll-hint" onclick="scrollToSection('principles')" role="button" tabindex="0" aria-label="Scroll to content">↓ SCROLL</div>
+    </section>
+
+    <!-- Principles Section -->
+    <section class="section" id="principles">
+      <div class="principles-grid">
+        <div class="principle" tabindex="0" role="button" aria-label="Rebel principle: Conformity is death. Break the rules they built to contain you.">
+          <div class="principle-content">
+            <div class="principle-num">01</div>
+            <div class="principle-text">
+              <h3>REBEL</h3>
+              <p>Conformity is death. Break the rules they built to contain you. The extraordinary is born in defiance.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="principle" tabindex="0" role="button" aria-label="Trust principle: Your gut speaks truth your brain will never grasp.">
+          <div class="principle-content">
+            <div class="principle-num">02</div>
+            <div class="principle-text">
+              <h3>TRUST</h3>
+              <p>Your gut speaks truth your brain will never grasp. Stop calculating. Stop justifying. Just move.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="principle" tabindex="0" role="button" aria-label="Burn principle: Love without limits. Give everything. Let it consume you.">
+          <div class="principle-content">
+            <div class="principle-num">03</div>
+            <div class="principle-text">
+              <h3>BURN</h3>
+              <p>Love without limits. Give everything. Let it consume you. This is the only currency that matters.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Manifesto Section -->
+    <section class="manifesto" id="manifesto">
+      <div class="manifesto-inner">
+        <h2 class="manifesto-title animate">
+          <span>NO</span>
+          <span class="red-word">REGRETS</span>
+        </h2>
+        <div class="manifesto-body">
+          <div>
+            <p class="animate">They want you measured. Controlled. Predictable. They want you to calculate every risk, weigh every option, choose safety over soul.</p>
+
+            <p class="animate"><strong>Reject it all.</strong></p>
+
+            <p class="animate">The beautiful mistake is choosing chaos over comfort. It's burning bridges to light your way forward. It's loving so hard it transforms you.</p>
+          </div>
+          <div>
+            <p class="animate">It's trusting yourself when everyone says you're wrong.</p>
+
+            <p class="animate">You will fail. You will hurt. You will be called reckless, foolish, impossible.</p>
+
+            <p class="animate"><strong>Perfect.</strong></p>
+
+            <p class="animate">Because in that destruction lies the only truth worth living: you chose yourself. You chose the irrational path. And that makes all the difference.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Proof Section -->
+    <section class="proof-section" id="proof">
+      <div class="proof-header animate">
+        <div class="proof-label">// PROOF OF CONCEPT</div>
+        <h2 class="proof-title">THE WORK</h2>
+      </div>
+      <div class="proof-grid">
+        <div class="proof-item animate" tabindex="0" role="button" aria-label="BurningHouse: Agency foundation and strategy">
+          <div class="proof-content">
+            <div class="proof-meta">REF: 001 / AGENCY FOUNDATION</div>
+            <h3 class="proof-name">BURNINGHOUSE</h3>
+            <p class="proof-desc">Founded and developed the agency's artist-first ethos, brand identity, and long-term market positioning. Built from rebellion.</p>
+            <span class="proof-tag">STRATEGY / ETHOS</span>
+          </div>
+        </div>
+
+        <div class="proof-item animate" tabindex="0" role="button" aria-label="The Adult Li(F)e: Content development and narrative strategy">
+          <div class="proof-content">
+            <div class="proof-meta">REF: 002 / CONTENT DEVELOPMENT</div>
+            <h3 class="proof-name">THE ADULT LI(F)E</h3>
+            <p class="proof-desc">Original drama series and sonic narrative strategy. Raw, unfiltered storytelling meets calculated cultural impact.</p>
+            <span class="proof-tag">STRATEGY / NARRATIVE</span>
+          </div>
+        </div>
+
+        <div class="proof-item animate" tabindex="0" role="button" aria-label="Madre: Film score and music supervision">
+          <div class="proof-content">
+            <div class="proof-meta">REF: 003 / FILM SCORE</div>
+            <h3 class="proof-name">MADRE</h3>
+            <p class="proof-desc">Executive music sourcing and license clearance for feature film. Every note served the story, not the algorithm.</p>
+            <span class="proof-tag">SUPERVISION</span>
+          </div>
+        </div>
+
+        <div class="proof-item animate" tabindex="0" role="button" aria-label="Andrómeda by LHARA: Music launch and PR campaign">
+          <div class="proof-content">
+            <div class="proof-meta">REF: 004 / MUSIC LAUNCH</div>
+            <h3 class="proof-name">ANDRÓMEDA by LHARA</h3>
+            <p class="proof-desc">Full 360° PR and marketing campaign. Magazine covers, listening parties, cultural moment creation.</p>
+            <span class="proof-tag">PR / EVENTS</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-zone" id="cta">
+      <div class="cta-intro animate">
+        This isn't philosophy. <strong style="color: var(--red);">This is how I work.</strong> For a decade, I've transformed rebellion into strategy, chaos into cultural movements, and gut instinct into sonic identities that shift the zeitgeist.
+      </div>
+      <a href="https://www.viccoronado.com" class="cta-button animate" onclick="unleashChaos(event)" target="_blank" rel="noopener noreferrer" aria-label="Visit VIC's official website">
+        <span>EMBRACE THE CHAOS</span>
+      </a>
+    </section>
+  </main>
+
+  <!-- Impact Message -->
+  <div class="impact-message" id="impactMessage" role="alert" aria-live="assertive">
+    <div class="impact-text">
+      BEAUTIFUL<br>DESTRUCTION<br>INITIATED
+    </div>
+  </div>
+
+  <!-- Cookie Consent Banner -->
+  <div class="cookie-consent show" id="cookieConsent" role="banner" aria-label="Cookie consent">
+    <div class="cookie-content">
+      <div class="cookie-text">
+        <p>This website uses minimal cookies to enhance your experience. By continuing, you agree to our <a href="/privacy-policy" target="_blank" rel="noopener">Privacy Policy</a>.</p>
+      </div>
+      <div class="cookie-buttons">
+        <button class="cookie-btn" onclick="rejectCookies()" aria-label="Reject cookies">Reject</button>
+        <button class="cookie-btn primary" onclick="acceptCookies()" aria-label="Accept cookies">Accept</button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    // Loading screen
+    window.addEventListener('load', () => {
+      const loading = document.getElementById('loading');
+      loading.classList.add('hide');
+      
+      // Check for cookie consent
+      if (!localStorage.getItem('cookieConsent')) {
+        setTimeout(() => {
+          document.getElementById('cookieConsent').classList.add('show');
+        }, 2000);
+      }
+    });
+
+    // Cookie consent functions
+    function acceptCookies() {
+      localStorage.setItem('cookieConsent', 'accepted');
+      document.getElementById('cookieConsent').classList.remove('show');
+      // Here you would initialize analytics
+      initializeAnalytics();
+    }
+
+    function rejectCookies() {
+      localStorage.setItem('cookieConsent', 'rejected');
+      document.getElementById('cookieConsent').classList.remove('show');
+    }
+
+    // Analytics placeholder
+    function initializeAnalytics() {
+      // Initialize Google Analytics or other tracking
+      console.log('Analytics initialized');
+    }
+
+    // Custom cursor
+    const cursor = document.querySelector('.cursor');
+    let mouseX = 0, mouseY = 0;
+
+    document.addEventListener('mousemove', (e) => {
+      mouseX = e.clientX;
+      mouseY = e.clientY;
+      cursor.style.left = mouseX + 'px';
+      cursor.style.top = mouseY + 'px';
+    });
+
+    // Cursor hover effects
+    const hoverElements = document.querySelectorAll('.principle, .proof-item, .cta-button, .cookie-btn');
+    hoverElements.forEach(el => {
+      el.addEventListener('mouseenter', () => cursor.classList.add('hover'));
+      el.addEventListener('mouseleave', () => cursor.classList.remove('hover'));
+    });
+
+    // Smooth scroll to section
+    function scrollToSection(sectionId) {
+      const section = document.getElementById(sectionId);
+      section.scrollIntoView({ behavior: 'smooth' });
+    }
+
+    // Scroll-triggered animations
+    const observerOptions = {
+      threshold: 0.1,
+      rootMargin: '0px 0px -50px 0px'
+    };
+
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          if (entry.target.classList.contains('manifesto-title')) {
+            entry.target.classList.add('animate');
+            
+            // Animate manifesto paragraphs with stagger
+            const paragraphs = entry.target.parentElement.querySelectorAll('.manifesto-body p');
+            paragraphs.forEach((p, index) => {
+              setTimeout(() => {
+                p.classList.add('animate');
+              }, index * 200);
+            });
+          } else if (entry.target.classList.contains('proof-header')) {
+            entry.target.classList.add('animate');
+          } else if (entry.target.classList.contains('proof-item')) {
+            entry.target.classList.add('animate');
+          } else if (entry.target.classList.contains('cta-intro')) {
+            entry.target.classList.add('animate');
+            
+            // Animate CTA button after intro
+            setTimeout(() => {
+              const ctaButton = document.querySelector('.cta-button');
+              ctaButton.classList.add('animate');
+            }, 500);
+          }
+        }
+      });
+    }, observerOptions);
+
+    // Observe elements for animation
+    document.addEventListener('DOMContentLoaded', () => {
+      const manifestoTitle = document.querySelector('.manifesto-title');
+      const proofHeader = document.querySelector('.proof-header');
+      const proofItems = document.querySelectorAll('.proof-item');
+      const ctaIntro = document.querySelector('.cta-intro');
+
+      if (manifestoTitle) observer.observe(manifestoTitle);
+      if (proofHeader) observer.observe(proofHeader);
+      proofItems.forEach(item => observer.observe(item));
+      if (ctaIntro) observer.observe(ctaIntro);
+    });
+
+    // Blood effects
+    let bloodEnabled = true;
+    let bloodCooldown = false;
+
+    function createBlood(x, y, isChaos = false) {
+      if (!bloodEnabled || bloodCooldown) return;
+      
+      const drop = document.createElement('div');
+      drop.className = 'blood-drop';
+      drop.style.left = x + 'px';
+      drop.style.top = y + 'px';
+      
+      const tx = (Math.random() - 0.5) * (isChaos ? 300 : 200);
+      const ty = Math.random() * (isChaos ? 400 : 300) + 100;
+      
+      drop.style.setProperty('--tx', tx + 'px');
+      drop.style.setProperty('--ty', ty + 'px');
+      
+      document.body.appendChild(drop);
+      
+      setTimeout(() => {
+        if (drop.parentNode) drop.remove();
+      }, 1500);
+
+      // Prevent blood spam
+      if (!isChaos) {
+        bloodCooldown = true;
+        setTimeout(() => {
+          bloodCooldown = false;
+        }, 100);
+      }
+    }
+
+    // Mouse move blood drops (reduced frequency)
+    document.addEventListener('mousemove', (e) => {
+      if (Math.random() > 0.98) {
+        createBlood(e.clientX, e.clientY);
+      }
+    });
+
+    // Scroll blood drops (reduced frequency)
+    let ticking = false;
+    document.addEventListener('scroll', () => {
+      if (!ticking) {
+        window.requestAnimationFrame(() => {
+          if (Math.random() > 0.97) {
+            const x = Math.random() * window.innerWidth;
+            const y = window.scrollY + Math.random() * window.innerHeight;
+            createBlood(x, y);
+          }
+          ticking = false;
+        });
+        ticking = true;
+      }
+    });
+
+    // Chaos unleashed function
+    function unleashChaos(e) {
+      e.preventDefault();
+      const link = e.currentTarget.href;
+      const message = document.getElementById('impactMessage');
+      
+      // Disable normal blood during chaos
+      bloodEnabled = false;
+      
+      // Show impact message
+      message.classList.add('active');
+      
+      // Create blood explosion
+      for (let i = 0; i < 80; i++) {
+        setTimeout(() => {
+          const x = Math.random() * window.innerWidth;
+          const y = Math.random() * window.innerHeight;
+          createBlood(x, y, true);
+        }, i * 15);
+      }
+      
+      // Create splash effect
+      setTimeout(() => {
+        message.classList.add('blood-fade');
+        const splashShapes = ['●', '◆', '■', '▲', '▼'];
+        
+        for (let i = 0; i < 25; i++) {
+          setTimeout(() => {
+            const splash = document.createElement('div');
+            splash.className = 'blood-splash';
+            splash.textContent = splashShapes[Math.floor(Math.random() * splashShapes.length)];
+            splash.style.left = Math.random() * window.innerWidth + 'px';
+            splash.style.top = Math.random() * window.innerHeight + 'px';
+            splash.style.fontSize = (Math.random() * 80 + 40) + 'px';
+            splash.style.color = Math.random() > 0.5 ? '#8B0000' : '#5C0000';
+            document.body.appendChild(splash);
+            
+            setTimeout(() => {
+              if (splash.parentNode) splash.remove();
+            }, 800);
+          }, i * 40);
+        }
+      }, 1200);
+      
+      // Navigate after animation
+      setTimeout(() => {
+        window.open(link, '_blank');
+        
+        // Reset
+        setTimeout(() => {
+          message.classList.remove('active', 'blood-fade');
+          bloodEnabled = true;
+        }, 500);
+      }, 2500);
+    }
+
+    // Keyboard navigation
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Enter' || e.key === ' ') {
+        const focused = document.activeElement;
+        if (focused.classList.contains('principle') || focused.classList.contains('proof-item')) {
+          focused.style.transform = 'scale(0.95)';
+          setTimeout(() => {
+            focused.style.transform = '';
+          }, 150);
+        }
+      }
+    });
+
+    // Performance optimization: Reduce animations on low-end devices
+    if (navigator.hardwareConcurrency && navigator.hardwareConcurrency <= 2) {
+      document.documentElement.style.setProperty('--animation-duration', '0.3s');
+    }
+
+    // Smooth scroll polyfill for older browsers
+    if (!('scrollBehavior' in document.documentElement.style)) {
+      const smoothScrollPolyfill = document.createElement('script');
+      smoothScrollPolyfill.src = 'https://cdn.jsdelivr.net/gh/iamdustan/smoothscroll@master/src/smoothscroll.js';
+      document.head.appendChild(smoothScrollPolyfill);
+    }
+  </script>
+
+
+  
+    </body>
+<html lang="en"><head>
+  <!-- Primary Meta Tags -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  
+  <!-- SEO Meta Tags -->
+  <title>VIC - The Most Beautiful Mistake | Creative Strategy &amp; Cultural Impact</title>
+  <meta name="title" content="VIC - The Most Beautiful Mistake | Creative Strategy &amp; Cultural Impact">
+  <meta name="description" content="Transforming rebellion into strategy, chaos into cultural movements. A decade of sonic identities that shift the zeitgeist. Based in Mexico City.">
+  <meta name="keywords" content="creative strategy, cultural impact, music supervision, sonic identity, artist development, Mexico City, VIC, BurningHouse">
+  <meta name="author" content="VIC">
+  <meta name="robots" content="index, follow">
+  
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://viccoronado.com/">
+  <meta property="og:title" content="VIC - The Most Beautiful Mistake | Creative Strategy &amp; Cultural Impact">
+  <meta property="og:description" content="Transforming rebellion into strategy, chaos into cultural movements. A decade of sonic identities that shift the zeitgeist.">
+  <meta property="og:image" content="https://viccoronado.com/og-image.jpg">
+  <meta property="og:site_name" content="VIC - The Most Beautiful Mistake">
+  <meta property="og:locale" content="en_US">
+  
+  <!-- Twitter -->
+  <meta property="twitter:card" content="summary_large_image">
+  <meta property="twitter:url" content="https://viccoronado.com/">
+  <meta property="twitter:title" content="VIC - The Most Beautiful Mistake | Creative Strategy &amp; Cultural Impact">
+  <meta property="twitter:description" content="Transforming rebellion into strategy, chaos into cultural movements.">
+  <meta property="twitter:image" content="https://viccoronado.com/og-image.jpg">
+  <meta name="twitter:creator" content="@viccoronado">
+  
+  <!-- Canonical URL -->
+  <link rel="canonical" href="https://viccoronado.com/">
+  
+  <!-- Favicon -->
+  <link rel="icon" type="image/x-icon" href="/favicon.ico">
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+  <link rel="manifest" href="/site.webmanifest">
+  
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.loli.net">
+  <link rel="preconnect" href="https://gstatic.loli.net" crossorigin="">
+  <link href="https://fonts.loli.net/css2?family=Bebas+Neue&amp;family=Inter:wght@300;400;700;900&amp;display=swap" rel="stylesheet">
+  
+  <!-- Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "VIC",
+    "url": "https://viccoronado.com",
+    "sameAs": [
+      "https://www.linkedin.com/in/viccoronado",
+      "https://www.instagram.com/viccoronado",
+      "https://twitter.com/viccoronado"
+    ],
+    "jobTitle": "Creative Strategist & Cultural Impact Specialist",
+    "worksFor": {
+      "@type": "Organization",
+      "name": "BurningHouse",
+      "description": "Artist-first creative agency"
+    },
+    "description": "Transforming rebellion into strategy, chaos into cultural movements",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Mexico City",
+      "addressCountry": "MX"
+    }
+  }
+  </script>
+  
+  <style>
+    :root {
+      --red: #8B0000;
+      --void: #0A0A0A;
+      --light: #EAEAE5;
+      --dark-red: #5C0000;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      background: var(--void);
+      color: var(--light);
+      overflow-x: hidden;
+      line-height: 1.6;
+    }
+
+    /* Grain Effect */
+    .grain {
+      position: fixed;
+      inset: 0;
+      background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 400 400' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)' opacity='0.02'/%3E%3C/svg%3E");
+      pointer-events: none;
+      z-index: 1000;
+      mix-blend-mode: overlay;
+    }
+
+    /* Custom Cursor */
+    .cursor {
+      position: fixed;
+      width: 20px;
+      height: 20px;
+      border: 2px solid var(--red);
+      border-radius: 50%;
+      pointer-events: none;
+      z-index: 9999;
+      transform: translate(-50%, -50%);
+      transition: transform 0.1s ease-out, opacity 0.2s ease;
+      opacity: 0.7;
+    }
+
+    .cursor.hover {
+      transform: translate(-50%, -50%) scale(1.5);
+      opacity: 1;
+    }
+
+    /* Skip to content link for accessibility */
+    .skip-link {
+      position: absolute;
+      top: -40px;
+      left: 0;
+      background: var(--red);
+      color: var(--light);
+      padding: 8px;
+      text-decoration: none;
+      z-index: 10000;
+      font-size: 0.8rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+    }
+
+    .skip-link:focus {
+      top: 0;
+    }
+
+    /* Hero Section */
+    .hero {
+      height: 100vh;
+      position: relative;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+    }
+
+    .hero::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background:
+        radial-gradient(circle at 20% 50%, rgba(139, 0, 0, 0.12) 0%, transparent 50%),
+        radial-gradient(circle at 80% 80%, rgba(139, 0, 0, 0.08) 0%, transparent 50%);
+      animation: pulse-glow 8s ease-in-out infinite;
+    }
+
+    @keyframes pulse-glow {
+      0%, 100% { opacity: 0.3; }
+      50% { opacity: 0.6; }
+    }
+
+    .title-container {
+      text-align: center;
+      position: relative;
+      z-index: 2;
+    }
+
+    h1 {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: clamp(3rem, 12vw, 15rem);
+      line-height: 0.85;
+      font-weight: 400;
+      letter-spacing: -0.02em;
+      margin-bottom: 2rem;
+    }
+
+    .title-line {
+      display: block;
+      overflow: hidden;
+    }
+
+    .word {
+      display: inline-block;
+      transform: translateY(120%);
+      animation: slide-up 1.2s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+    }
+
+    .word:nth-child(1) { animation-delay: 0.1s; }
+    .word:nth-child(2) { animation-delay: 0.2s; }
+    .word:nth-child(3) { animation-delay: 0.4s; color: var(--red); }
+    .word:nth-child(4) { animation-delay: 0.6s; }
+
+    @keyframes slide-up {
+      to { transform: translateY(0); }
+    }
+
+    .tagline {
+      font-size: clamp(0.8rem, 1.8vw, 1rem);
+      letter-spacing: 0.5em;
+      text-transform: uppercase;
+      font-weight: 700;
+      opacity: 0;
+      animation: fade-in 1s ease 1.2s forwards;
+    }
+
+    @keyframes fade-in {
+      to { opacity: 0.7; }
+    }
+
+    .scroll-hint {
+      position: absolute;
+      bottom: 5vh;
+      left: 50%;
+      transform: translateX(-50%);
+      font-size: 0.7rem;
+      letter-spacing: 0.3em;
+      text-transform: uppercase;
+      opacity: 0.4;
+      animation: float-hint 2s ease-in-out infinite;
+      cursor: pointer;
+      transition: opacity 0.3s ease;
+    }
+
+    .scroll-hint:hover {
+      opacity: 0.8;
+    }
+
+    @keyframes float-hint {
+      0%, 100% { transform: translateX(-50%) translateY(0); }
+      50% { transform: translateX(-50%) translateY(-10px); }
+    }
+
+    /* Principles Section */
+    .section {
+      position: relative;
+      padding: 15vh 5vw;
+    }
+
+    .principles-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 0;
+      max-width: 1800px;
+      margin: 0 auto;
+    }
+
+    .principle {
+      aspect-ratio: 1;
+      padding: clamp(2rem, 6vw, 5rem);
+      border: 1px solid rgba(234, 234, 229, 0.05);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      position: relative;
+      overflow: hidden;
+      background: var(--void);
+      transition: all 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+      cursor: pointer;
+    }
+
+    .principle::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: var(--red);
+      transform: translateY(100%);
+      transition: transform 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    .principle:hover::before {
+      transform: translateY(0);
+    }
+
+    .principle:hover {
+      border-color: transparent;
+      transform: translateY(-5px);
+    }
+
+    .principle-content {
+      position: relative;
+      z-index: 1;
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .principle-num {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: clamp(4rem, 10vw, 10rem);
+      line-height: 0.8;
+      opacity: 0.1;
+      transition: opacity 0.6s;
+    }
+
+    .principle:hover .principle-num {
+      opacity: 0.2;
+    }
+
+    .principle-text h3 {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: clamp(2rem, 4vw, 4rem);
+      margin-bottom: 1rem;
+      font-weight: 400;
+      transition: transform 0.3s ease;
+    }
+
+    .principle:hover .principle-text h3 {
+      transform: translateX(10px);
+    }
+
+    .principle-text p {
+      font-size: clamp(0.85rem, 1.1vw, 1rem);
+      line-height: 1.6;
+      font-weight: 300;
+      opacity: 0.8;
+    }
+
+    /* Manifesto Section */
+    .manifesto {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      padding: 10vh 5vw;
+      position: relative;
+    }
+
+    .manifesto-inner {
+      max-width: 1400px;
+      margin: 0 auto;
+      width: 100%;
+    }
+
+    .manifesto-title {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: clamp(4rem, 10vw, 12rem);
+      line-height: 0.85;
+      margin-bottom: 5rem;
+      font-weight: 400;
+      opacity: 0;
+      transform: translateY(50px);
+    }
+
+    .manifesto-title.animate {
+      animation: slide-up-manifesto 1s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+    }
+
+    @keyframes slide-up-manifesto {
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    .manifesto-title span {
+      display: block;
+    }
+
+    .manifesto-title .red-word {
+      color: var(--red);
+    }
+
+    .manifesto-body {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 4rem;
+      font-size: clamp(1rem, 1.5vw, 1.3rem);
+      line-height: 1.6;
+      font-weight: 300;
+      margin-bottom: 6rem;
+    }
+
+    .manifesto-body p {
+      margin-bottom: 2rem;
+      opacity: 0;
+      transform: translateY(30px);
+    }
+
+    .manifesto-body p.animate {
+      animation: fade-in-text 0.8s ease forwards;
+    }
+
+    @keyframes fade-in-text {
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    .manifesto-body strong {
+      font-weight: 700;
+      color: var(--red);
+    }
+
+    /* Proof Section */
+    .proof-section {
+      padding: 15vh 5vw;
+      border-top: 1px solid rgba(234, 234, 229, 0.1);
+      border-bottom: 1px solid rgba(234, 234, 229, 0.1);
+    }
+
+    .proof-header {
+      max-width: 1400px;
+      margin: 0 auto 8rem;
+      opacity: 0;
+      transform: translateY(50px);
+    }
+
+    .proof-header.animate {
+      animation: slide-up-manifesto 1s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+    }
+
+    .proof-label {
+      font-size: 0.7rem;
+      letter-spacing: 0.4em;
+      text-transform: uppercase;
+      color: var(--red);
+      margin-bottom: 2rem;
+      font-weight: 700;
+    }
+
+    .proof-title {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: clamp(3rem, 8vw, 8rem);
+      line-height: 0.9;
+      font-weight: 400;
+      margin-bottom: 2rem;
+    }
+
+    .proof-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 1px;
+      background: rgba(234, 234, 229, 0.1);
+      max-width: 1800px;
+      margin: 0 auto;
+    }
+
+    .proof-item {
+      background: var(--void);
+      padding: clamp(2.5rem, 5vw, 5rem);
+      position: relative;
+      overflow: hidden;
+      transition: all 0.5s cubic-bezier(0.16, 1, 0.3, 1);
+      cursor: pointer;
+      opacity: 0;
+      transform: translateY(50px);
+    }
+
+    .proof-item.animate {
+      animation: slide-up-proof 0.8s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+    }
+
+    @keyframes slide-up-proof {
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    .proof-item::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: var(--red);
+      opacity: 0;
+      transition: opacity 0.5s;
+    }
+
+    .proof-item:hover::before {
+      opacity: 0.05;
+    }
+
+    .proof-item:hover {
+      transform: scale(1.02);
+      z-index: 10;
+    }
+
+    .proof-content {
+      position: relative;
+      z-index: 1;
+    }
+
+    .proof-meta {
+      font-size: 0.7rem;
+      text-transform: uppercase;
+      letter-spacing: 0.2em;
+      opacity: 0.5;
+      margin-bottom: 1.5rem;
+    }
+
+    .proof-name {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: clamp(2rem, 4vw, 3.5rem);
+      line-height: 0.9;
+      margin-bottom: 1.5rem;
+      font-weight: 400;
+      transition: color 0.3s ease;
+    }
+
+    .proof-item:hover .proof-name {
+      color: var(--red);
+    }
+
+    .proof-desc {
+      font-size: clamp(0.85rem, 1vw, 0.95rem);
+      line-height: 1.6;
+      opacity: 0.7;
+      margin-bottom: 2rem;
+    }
+
+    .proof-tag {
+      display: inline-block;
+      padding: 0.4rem 1rem;
+      border: 1px solid rgba(234, 234, 229, 0.2);
+      font-size: 0.7rem;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      transition: all 0.3s ease;
+    }
+
+    .proof-item:hover .proof-tag {
+      border-color: var(--red);
+      color: var(--red);
+    }
+
+    /* CTA Section */
+    .cta-zone {
+      text-align: center;
+      padding: 15vh 5vw;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .cta-intro {
+      max-width: 800px;
+      font-size: clamp(1.2rem, 2.5vw, 2rem);
+      line-height: 1.4;
+      font-weight: 300;
+      margin-bottom: 6rem;
+      opacity: 0;
+      transform: translateY(50px);
+    }
+
+    .cta-intro.animate {
+      animation: slide-up-manifesto 1s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+    }
+
+    .cta-button {
+      display: inline-block;
+      padding: 1.5rem 4rem;
+      background: transparent;
+      color: var(--light);
+      border: 2px solid var(--light);
+      font-size: 0.8rem;
+      font-weight: 900;
+      letter-spacing: 0.3em;
+      text-transform: uppercase;
+      cursor: pointer;
+      position: relative;
+      overflow: hidden;
+      transition: all 0.5s cubic-bezier(0.16, 1, 0.3, 1);
+      text-decoration: none;
+      opacity: 0;
+      transform: translateY(50px);
+    }
+
+    .cta-button.animate {
+      animation: slide-up-manifesto 1s cubic-bezier(0.16, 1, 0.3, 1) 0.3s forwards;
+    }
+
+    .cta-button::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: var(--red);
+      transform: translateX(-100%);
+      transition: transform 0.5s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    .cta-button:hover::before {
+      transform: translateX(0);
+    }
+
+    .cta-button:hover {
+      border-color: var(--red);
+      transform: translateY(-2px);
+    }
+
+    .cta-button span {
+      position: relative;
+      z-index: 1;
+    }
+
+    /* Impact Message */
+    .impact-message {
+      position: fixed;
+      inset: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      opacity: 0;
+      pointer-events: none;
+      z-index: 9999;
+      transition: all 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+      background: rgba(10, 10, 10, 0.95);
+    }
+
+    .impact-message.active {
+      opacity: 1;
+    }
+
+    .impact-message.blood-fade {
+      background: var(--red);
+      opacity: 1;
+    }
+
+    .impact-text {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: clamp(2.5rem, 8vw, 10rem);
+      line-height: 0.9;
+      text-align: center;
+      color: var(--red);
+      transition: opacity 0.5s;
+    }
+
+    .impact-message.blood-fade .impact-text {
+      opacity: 0;
+    }
+
+    /* Blood Effects */
+    .blood-drop {
+      position: fixed;
+      width: 3px;
+      height: 3px;
+      background: var(--red);
+      border-radius: 50%;
+      pointer-events: none;
+      animation: drop 1.5s ease-out forwards;
+      z-index: 999;
+    }
+
+    @keyframes drop {
+      0% {
+        transform: translate(0, 0) scale(1);
+        opacity: 1;
+      }
+      100% {
+        transform: translate(var(--tx), var(--ty)) scale(0);
+        opacity: 0;
+      }
+    }
+
+    .blood-splash {
+      position: fixed;
+      pointer-events: none;
+      z-index: 10000;
+      animation: splash 0.8s ease-out forwards;
+    }
+
+    @keyframes splash {
+      0% {
+        transform: scale(0) rotate(0deg);
+        opacity: 1;
+      }
+      100% {
+        transform: scale(2) rotate(180deg);
+        opacity: 0;
+      }
+    }
+
+    /* Cookie Consent Banner */
+    .cookie-consent {
+      position: fixed;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      background: rgba(10, 10, 10, 0.95);
+      backdrop-filter: blur(10px);
+      padding: 1rem 2rem;
+      border-top: 1px solid rgba(234, 234, 229, 0.1);
+      z-index: 10001;
+      transform: translateY(100%);
+      transition: transform 0.3s ease;
+    }
+
+    .cookie-consent.show {
+      transform: translateY(0);
+    }
+
+    .cookie-content {
+      max-width: 1200px;
+      margin: 0 auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 1rem;
+      flex-wrap: wrap;
+    }
+
+    .cookie-text {
+      font-size: 0.85rem;
+      opacity: 0.8;
+    }
+
+    .cookie-text a {
+      color: var(--red);
+      text-decoration: none;
+      font-weight: 700;
+    }
+
+    .cookie-text a:hover {
+      text-decoration: underline;
+    }
+
+    .cookie-buttons {
+      display: flex;
+      gap: 1rem;
+    }
+
+    .cookie-btn {
+      padding: 0.5rem 1.5rem;
+      border: 1px solid var(--light);
+      background: transparent;
+      color: var(--light);
+      font-size: 0.8rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      cursor: pointer;
+      transition: all 0.3s ease;
+    }
+
+    .cookie-btn.primary {
+      background: var(--red);
+      border-color: var(--red);
+    }
+
+    .cookie-btn:hover {
+      transform: translateY(-2px);
+      opacity: 0.8;
+    }
+
+    /* Responsive Design */
+    @media (max-width: 968px) {
+      .principles-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .principle {
+        aspect-ratio: auto;
+        min-height: 50vh;
+      }
+
+      .manifesto-body {
+        grid-template-columns: 1fr;
+        gap: 2rem;
+      }
+
+      .proof-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .cursor {
+        display: none;
+      }
+
+      h1 {
+        font-size: clamp(2.5rem, 10vw, 8rem);
+      }
+
+      .cta-button {
+        padding: 1.2rem 2.5rem;
+        font-size: 0.75rem;
+      }
+
+      .cookie-content {
+        flex-direction: column;
+        text-align: center;
+      }
+    }
+
+    @media (max-width: 480px) {
+      .hero {
+        padding: 0 1rem;
+      }
+
+      .section {
+        padding: 10vh 1rem;
+      }
+
+      .manifesto {
+        padding: 10vh 1rem;
+      }
+
+      .proof-section {
+        padding: 10vh 1rem;
+      }
+
+      .cta-zone {
+        padding: 10vh 1rem;
+      }
+
+      .principle {
+        padding: 2rem;
+      }
+
+      .proof-item {
+        padding: 2rem;
+      }
+
+      .cookie-buttons {
+        flex-direction: column;
+        width: 100%;
+      }
+
+      .cookie-btn {
+        width: 100%;
+      }
+    }
+
+    /* Accessibility */
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+      }
+    }
+
+    /* Focus styles for keyboard navigation */
+    .principle:focus,
+    .proof-item:focus,
+    .cta-button:focus,
+    .cookie-btn:focus {
+      outline: 2px solid var(--red);
+      outline-offset: 2px;
+    }
+
+    /* Loading animation */
+    .loading {
+      position: fixed;
+      inset: 0;
+      background: var(--void);
+      z-index: 10002;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: opacity 0.5s ease;
+    }
+
+    .loading.hide {
+      opacity: 0;
+      pointer-events: none;
+    }
+
+    .loading-text {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: 2rem;
+      color: var(--red);
+      animation: pulse 1.5s ease-in-out infinite;
+    }
+
+    @keyframes pulse {
+      0%, 100% { opacity: 0.3; }
+      50% { opacity: 1; }
+    }
+  </style>
+<script src="https://www.kimi.com/sdk-seed.js" defer=""></script><script src="https://statics.moonshot.cn/sdk/preview-widgets.min.js?v=1" async=""></script><style>:is([id*='google_ads_iframe'],[id*='taboola-'],.taboolaHeight,.taboola-placeholder,#top-ad,#credential_picker_container,#credentials-picker-container,#credential_picker_iframe,[id*='google-one-tap-iframe'],#google-one-tap-popup-container,.google-one-tap__module,.google-one-tap-modal-div,#amp_floatingAdDiv,#ez-content-blocker-container) {display:none!important;min-height:0!important;height:0!important;}</style>
+    <style>
+      .kimi-brand-container {
+        position: fixed;
+        bottom: 16px;
+        right: 16px;
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        z-index: 99999999;
+        transition: opacity 0.3s ease;
+      }
+
+      .kimi-brand-close-icon {
+        cursor: pointer;
+        border-radius: 50%;
+        width: 26px;
+        height: 26px;
+        background: rgba(69, 69, 69, 0.70);
+        display: none;
+        align-items: center;
+        justify-content: center;
+        border: 0.5px solid rgba(255, 255, 255, 0.15);
+      }
+
+      .kimi-brand-container:hover .kimi-brand-close-icon {
+        display: flex;
+      }
+
+      .kimi-brand-link {
+        background: #000;
+        color: white;
+        padding: 4px 6px 4px 4px;
+        border-radius: 16px;
+        font-family: Arial, sans-serif;
+        font-size: 12px;
+        line-height: 18px;
+        cursor: pointer;
+        display: flex;
+        align-items: center;
+        gap: 4px;
+        border: 0.5px solid rgba(255, 255, 255, 0.15);
+        text-decoration: none;
+      }
+
+      .kimi-brand-container:hover .kimi-brand-icon {
+        width: 16px;
+      }
+
+      .kimi-brand-icon {
+        width: 0;
+        overflow: hidden;
+        transition: width 0.3s ease;
+        pointer-events: none;
+      }
+
+      .kimi-brand-avatar {
+        width: 18px;
+        height: 18px;
+        border: 0.5px solid rgba(255, 255, 255, 0.15);
+        border-radius: 50%;
+      }
+    </style>
+  </head>
+<body>
+  <!-- Loading Screen -->
+  <div class="loading hide" id="loading">
+    <div class="loading-text">LOADING</div>
+  </div>
+
+  <!-- Skip to content link -->
+  <a href="#main" class="skip-link">Skip to main content</a>
+
+  <div class="grain"></div>
+  <div class="cursor" style="left: 16px; top: 430px;"></div>
+
+  <!-- Main Content -->
+  <main id="main">
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+      <div class="title-container">
+        <h1>
+          <span class="title-line">
+            <span class="word">THE</span>
+          </span>
+          <span class="title-line">
+            <span class="word">MOST</span>
+            <span class="word">BEAUTIFUL</span>
+          </span>
+          <span class="title-line">
+            <span class="word">MISTAKE</span>
+          </span>
+        </h1>
+        <p class="tagline">WHERE LOGIC DIES</p>
+      </div>
+      <div class="scroll-hint" onclick="scrollToSection('principles')" role="button" tabindex="0" aria-label="Scroll to content">↓ SCROLL</div>
+    </section>
+
+    <!-- Principles Section -->
+    <section class="section" id="principles">
+      <div class="principles-grid">
+        <div class="principle" tabindex="0" role="button" aria-label="Rebel principle: Conformity is death. Break the rules they built to contain you.">
+          <div class="principle-content">
+            <div class="principle-num">01</div>
+            <div class="principle-text">
+              <h3>REBEL</h3>
+              <p>Conformity is death. Break the rules they built to contain you. The extraordinary is born in defiance.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="principle" tabindex="0" role="button" aria-label="Trust principle: Your gut speaks truth your brain will never grasp.">
+          <div class="principle-content">
+            <div class="principle-num">02</div>
+            <div class="principle-text">
+              <h3>TRUST</h3>
+              <p>Your gut speaks truth your brain will never grasp. Stop calculating. Stop justifying. Just move.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="principle" tabindex="0" role="button" aria-label="Burn principle: Love without limits. Give everything. Let it consume you.">
+          <div class="principle-content">
+            <div class="principle-num">03</div>
+            <div class="principle-text">
+              <h3>BURN</h3>
+              <p>Love without limits. Give everything. Let it consume you. This is the only currency that matters.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Manifesto Section -->
+    <section class="manifesto" id="manifesto">
+      <div class="manifesto-inner">
+        <h2 class="manifesto-title animate">
+          <span>NO</span>
+          <span class="red-word">REGRETS</span>
+        </h2>
+        <div class="manifesto-body">
+          <div>
+            <p class="animate">They want you measured. Controlled. Predictable. They want you to calculate every risk, weigh every option, choose safety over soul.</p>
+
+            <p class="animate"><strong>Reject it all.</strong></p>
+
+            <p class="animate">The beautiful mistake is choosing chaos over comfort. It's burning bridges to light your way forward. It's loving so hard it transforms you.</p>
+          </div>
+          <div>
+            <p class="animate">It's trusting yourself when everyone says you're wrong.</p>
+
+            <p class="animate">You will fail. You will hurt. You will be called reckless, foolish, impossible.</p>
+
+            <p class="animate"><strong>Perfect.</strong></p>
+
+            <p class="animate">Because in that destruction lies the only truth worth living: you chose yourself. You chose the irrational path. And that makes all the difference.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Proof Section -->
+    <section class="proof-section" id="proof">
+      <div class="proof-header animate">
+        <div class="proof-label">// PROOF OF CONCEPT</div>
+        <h2 class="proof-title">THE WORK</h2>
+      </div>
+      <div class="proof-grid">
+        <div class="proof-item animate" tabindex="0" role="button" aria-label="BurningHouse: Agency foundation and strategy">
+          <div class="proof-content">
+            <div class="proof-meta">REF: 001 / AGENCY FOUNDATION</div>
+            <h3 class="proof-name">BURNINGHOUSE</h3>
+            <p class="proof-desc">Founded and developed the agency's artist-first ethos, brand identity, and long-term market positioning. Built from rebellion.</p>
+            <span class="proof-tag">STRATEGY / ETHOS</span>
+          </div>
+        </div>
+
+        <div class="proof-item animate" tabindex="0" role="button" aria-label="The Adult Li(F)e: Content development and narrative strategy">
+          <div class="proof-content">
+            <div class="proof-meta">REF: 002 / CONTENT DEVELOPMENT</div>
+            <h3 class="proof-name">THE ADULT LI(F)E</h3>
+            <p class="proof-desc">Original drama series and sonic narrative strategy. Raw, unfiltered storytelling meets calculated cultural impact.</p>
+            <span class="proof-tag">STRATEGY / NARRATIVE</span>
+          </div>
+        </div>
+
+        <div class="proof-item animate" tabindex="0" role="button" aria-label="Madre: Film score and music supervision">
+          <div class="proof-content">
+            <div class="proof-meta">REF: 003 / FILM SCORE</div>
+            <h3 class="proof-name">MADRE</h3>
+            <p class="proof-desc">Executive music sourcing and license clearance for feature film. Every note served the story, not the algorithm.</p>
+            <span class="proof-tag">SUPERVISION</span>
+          </div>
+        </div>
+
+        <div class="proof-item animate" tabindex="0" role="button" aria-label="Andrómeda by LHARA: Music launch and PR campaign">
+          <div class="proof-content">
+            <div class="proof-meta">REF: 004 / MUSIC LAUNCH</div>
+            <h3 class="proof-name">ANDRÓMEDA by LHARA</h3>
+            <p class="proof-desc">Full 360° PR and marketing campaign. Magazine covers, listening parties, cultural moment creation.</p>
+            <span class="proof-tag">PR / EVENTS</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-zone" id="cta">
+      <div class="cta-intro animate">
+        This isn't philosophy. <strong style="color: var(--red);">This is how I work.</strong> For a decade, I've transformed rebellion into strategy, chaos into cultural movements, and gut instinct into sonic identities that shift the zeitgeist.
+      </div>
+      <a href="https://www.viccoronado.com" class="cta-button animate" onclick="unleashChaos(event)" target="_blank" rel="noopener noreferrer" aria-label="Visit VIC's official website">
+        <span>EMBRACE THE CHAOS</span>
+      </a>
+    </section>
+  </main>
+
+  <!-- Impact Message -->
+  <div class="impact-message" id="impactMessage" role="alert" aria-live="assertive">
+    <div class="impact-text">
+      BEAUTIFUL<br>DESTRUCTION<br>INITIATED
+    </div>
+  </div>
+
+  <!-- Cookie Consent Banner -->
+  <div class="cookie-consent show" id="cookieConsent" role="banner" aria-label="Cookie consent">
+    <div class="cookie-content">
+      <div class="cookie-text">
+        <p>This website uses minimal cookies to enhance your experience. By continuing, you agree to our <a href="/privacy-policy" target="_blank" rel="noopener">Privacy Policy</a>.</p>
+      </div>
+      <div class="cookie-buttons">
+        <button class="cookie-btn" onclick="rejectCookies()" aria-label="Reject cookies">Reject</button>
+        <button class="cookie-btn primary" onclick="acceptCookies()" aria-label="Accept cookies">Accept</button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    // Loading screen
+    window.addEventListener('load', () => {
+      const loading = document.getElementById('loading');
+      loading.classList.add('hide');
+      
+      // Check for cookie consent
+      if (!localStorage.getItem('cookieConsent')) {
+        setTimeout(() => {
+          document.getElementById('cookieConsent').classList.add('show');
+        }, 2000);
+      }
+    });
+
+    // Cookie consent functions
+    function acceptCookies() {
+      localStorage.setItem('cookieConsent', 'accepted');
+      document.getElementById('cookieConsent').classList.remove('show');
+      // Here you would initialize analytics
+      initializeAnalytics();
+    }
+
+    function rejectCookies() {
+      localStorage.setItem('cookieConsent', 'rejected');
+      document.getElementById('cookieConsent').classList.remove('show');
+    }
+
+    // Analytics placeholder
+    function initializeAnalytics() {
+      // Initialize Google Analytics or other tracking
+      console.log('Analytics initialized');
+    }
+
+    // Custom cursor
+    const cursor = document.querySelector('.cursor');
+    let mouseX = 0, mouseY = 0;
+
+    document.addEventListener('mousemove', (e) => {
+      mouseX = e.clientX;
+      mouseY = e.clientY;
+      cursor.style.left = mouseX + 'px';
+      cursor.style.top = mouseY + 'px';
+    });
+
+    // Cursor hover effects
+    const hoverElements = document.querySelectorAll('.principle, .proof-item, .cta-button, .cookie-btn');
+    hoverElements.forEach(el => {
+      el.addEventListener('mouseenter', () => cursor.classList.add('hover'));
+      el.addEventListener('mouseleave', () => cursor.classList.remove('hover'));
+    });
+
+    // Smooth scroll to section
+    function scrollToSection(sectionId) {
+      const section = document.getElementById(sectionId);
+      section.scrollIntoView({ behavior: 'smooth' });
+    }
+
+    // Scroll-triggered animations
+    const observerOptions = {
+      threshold: 0.1,
+      rootMargin: '0px 0px -50px 0px'
+    };
+
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          if (entry.target.classList.contains('manifesto-title')) {
+            entry.target.classList.add('animate');
+            
+            // Animate manifesto paragraphs with stagger
+            const paragraphs = entry.target.parentElement.querySelectorAll('.manifesto-body p');
+            paragraphs.forEach((p, index) => {
+              setTimeout(() => {
+                p.classList.add('animate');
+              }, index * 200);
+            });
+          } else if (entry.target.classList.contains('proof-header')) {
+            entry.target.classList.add('animate');
+          } else if (entry.target.classList.contains('proof-item')) {
+            entry.target.classList.add('animate');
+          } else if (entry.target.classList.contains('cta-intro')) {
+            entry.target.classList.add('animate');
+            
+            // Animate CTA button after intro
+            setTimeout(() => {
+              const ctaButton = document.querySelector('.cta-button');
+              ctaButton.classList.add('animate');
+            }, 500);
+          }
+        }
+      });
+    }, observerOptions);
+
+    // Observe elements for animation
+    document.addEventListener('DOMContentLoaded', () => {
+      const manifestoTitle = document.querySelector('.manifesto-title');
+      const proofHeader = document.querySelector('.proof-header');
+      const proofItems = document.querySelectorAll('.proof-item');
+      const ctaIntro = document.querySelector('.cta-intro');
+
+      if (manifestoTitle) observer.observe(manifestoTitle);
+      if (proofHeader) observer.observe(proofHeader);
+      proofItems.forEach(item => observer.observe(item));
+      if (ctaIntro) observer.observe(ctaIntro);
+    });
+
+    // Blood effects
+    let bloodEnabled = true;
+    let bloodCooldown = false;
+
+    function createBlood(x, y, isChaos = false) {
+      if (!bloodEnabled || bloodCooldown) return;
+      
+      const drop = document.createElement('div');
+      drop.className = 'blood-drop';
+      drop.style.left = x + 'px';
+      drop.style.top = y + 'px';
+      
+      const tx = (Math.random() - 0.5) * (isChaos ? 300 : 200);
+      const ty = Math.random() * (isChaos ? 400 : 300) + 100;
+      
+      drop.style.setProperty('--tx', tx + 'px');
+      drop.style.setProperty('--ty', ty + 'px');
+      
+      document.body.appendChild(drop);
+      
+      setTimeout(() => {
+        if (drop.parentNode) drop.remove();
+      }, 1500);
+
+      // Prevent blood spam
+      if (!isChaos) {
+        bloodCooldown = true;
+        setTimeout(() => {
+          bloodCooldown = false;
+        }, 100);
+      }
+    }
+
+    // Mouse move blood drops (reduced frequency)
+    document.addEventListener('mousemove', (e) => {
+      if (Math.random() > 0.98) {
+        createBlood(e.clientX, e.clientY);
+      }
+    });
+
+    // Scroll blood drops (reduced frequency)
+    let ticking = false;
+    document.addEventListener('scroll', () => {
+      if (!ticking) {
+        window.requestAnimationFrame(() => {
+          if (Math.random() > 0.97) {
+            const x = Math.random() * window.innerWidth;
+            const y = window.scrollY + Math.random() * window.innerHeight;
+            createBlood(x, y);
+          }
+          ticking = false;
+        });
+        ticking = true;
+      }
+    });
+
+    // Chaos unleashed function
+    function unleashChaos(e) {
+      e.preventDefault();
+      const link = e.currentTarget.href;
+      const message = document.getElementById('impactMessage');
+      
+      // Disable normal blood during chaos
+      bloodEnabled = false;
+      
+      // Show impact message
+      message.classList.add('active');
+      
+      // Create blood explosion
+      for (let i = 0; i < 80; i++) {
+        setTimeout(() => {
+          const x = Math.random() * window.innerWidth;
+          const y = Math.random() * window.innerHeight;
+          createBlood(x, y, true);
+        }, i * 15);
+      }
+      
+      // Create splash effect
+      setTimeout(() => {
+        message.classList.add('blood-fade');
+        const splashShapes = ['●', '◆', '■', '▲', '▼'];
+        
+        for (let i = 0; i < 25; i++) {
+          setTimeout(() => {
+            const splash = document.createElement('div');
+            splash.className = 'blood-splash';
+            splash.textContent = splashShapes[Math.floor(Math.random() * splashShapes.length)];
+            splash.style.left = Math.random() * window.innerWidth + 'px';
+            splash.style.top = Math.random() * window.innerHeight + 'px';
+            splash.style.fontSize = (Math.random() * 80 + 40) + 'px';
+            splash.style.color = Math.random() > 0.5 ? '#8B0000' : '#5C0000';
+            document.body.appendChild(splash);
+            
+            setTimeout(() => {
+              if (splash.parentNode) splash.remove();
+            }, 800);
+          }, i * 40);
+        }
+      }, 1200);
+      
+      // Navigate after animation
+      setTimeout(() => {
+        window.open(link, '_blank');
+        
+        // Reset
+        setTimeout(() => {
+          message.classList.remove('active', 'blood-fade');
+          bloodEnabled = true;
+        }, 500);
+      }, 2500);
+    }
+
+    // Keyboard navigation
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Enter' || e.key === ' ') {
+        const focused = document.activeElement;
+        if (focused.classList.contains('principle') || focused.classList.contains('proof-item')) {
+          focused.style.transform = 'scale(0.95)';
+          setTimeout(() => {
+            focused.style.transform = '';
+          }, 150);
+        }
+      }
+    });
+
+    // Performance optimization: Reduce animations on low-end devices
+    if (navigator.hardwareConcurrency && navigator.hardwareConcurrency <= 2) {
+      document.documentElement.style.setProperty('--animation-duration', '0.3s');
+    }
+
+    // Smooth scroll polyfill for older browsers
+    if (!('scrollBehavior' in document.documentElement.style)) {
+      const smoothScrollPolyfill = document.createElement('script');
+      smoothScrollPolyfill.src = 'https://cdn.jsdelivr.net/gh/iamdustan/smoothscroll@master/src/smoothscroll.js';
+      document.head.appendChild(smoothScrollPolyfill);
+    }
+  </script>
+
+
+  
+    </body></html>
